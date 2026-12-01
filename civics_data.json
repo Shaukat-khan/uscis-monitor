@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T01:25:54Z",
+  "generated_at": "2026-12-01T04:21:01Z",
   "sources": {
     "civics_pdf": "https://www.uscis.gov/sites/default/files/document/questions-and-answers/2025-Civics-Test-128-Questions-and-Answers.pdf",
     "civics_pdf_sha256": "f280608c0fb6dc1eba344b4746a7ba52d02fe411fba30cedd4371819f0abe11c",
@@ -1728,6 +1728,13 @@
       "class": 1
     },
     {
+      "name": "Ashley Moody",
+      "state": "FL",
+      "party": "Republican",
+      "url": "https://www.moody.senate.gov",
+      "class": 3
+    },
+    {
       "name": "Rick Scott",
       "state": "FL",
       "party": "Republican",
@@ -1857,7 +1864,7 @@
       "name": "John Kennedy",
       "state": "LA",
       "party": "Republican",
-      "url": "https://www.kennedy.senate.gov/public",
+      "url": "https://www.kennedy.senate.gov",
       "class": 3
     },
     {
@@ -1878,7 +1885,7 @@
       "name": "Angela D. Alsobrooks",
       "state": "MD",
       "party": "Democrat",
-      "url": "https://www.alsobrooks.senate.gov",
+      "url": "https://alsobrooks.senate.gov",
       "class": 1
     },
     {
@@ -2092,11 +2099,11 @@
       "class": 1
     },
     {
-      "name": "Alan Armstrong",
-      "state": "OK",
+      "name": "Jon Husted",
+      "state": "OH",
       "party": "Republican",
-      "url": "https://www.armstrong.senate.gov",
-      "class": 2
+      "url": "https://www.husted.senate.gov",
+      "class": 3
     },
     {
       "name": "James Lankford",
@@ -2104,6 +2111,13 @@
       "party": "Republican",
       "url": "https://www.lankford.senate.gov",
       "class": 3
+    },
+    {
+      "name": "Kevin Hern",
+      "state": "OK",
+      "party": "Republican",
+      "url": "https://www.hern.senate.gov",
+      "class": 2
     },
     {
       "name": "Jeff Merkley",
@@ -2123,7 +2137,7 @@
       "name": "David McCormick",
       "state": "PA",
       "party": "Republican",
-      "url": "https://www.mccormick.senate.gov",
+      "url": "https://mccormick.senate.gov",
       "class": 1
     },
     {
@@ -4519,7 +4533,7 @@
       "name": "Kevin Hern",
       "state": "OK",
       "party": "Republican",
-      "url": "https://hern.house.gov",
+      "url": null,
       "district": "1"
     },
     {
