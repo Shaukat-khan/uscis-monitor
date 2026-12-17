@@ -7,7 +7,9 @@
     "legislators": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
     "governors": "https://en.wikipedia.org/wiki/List_of_current_United_States_governors",
     "house": "https://www.house.gov/representatives",
-    "senate": "https://www.senate.gov/senators/index.htm"
+    "senate": "https://www.senate.gov/senators/index.htm",
+    "house_clerk_roster": "https://clerk.house.gov/xml/lists/MemberData.xml",
+    "house_clerk_published_at": "2026-12-03"
   },
   "civics_questions": {
     "1": {
@@ -158,8 +160,7 @@
       "answers": [
         "So one part does not become too powerful",
         "Checks and balances",
-        "Separation of powers",
-        "B: System of Government"
+        "Separation of powers"
       ],
       "senior": false
     },
@@ -228,8 +229,7 @@
       "number": 23,
       "question": "Who is one of your state’s U.S. senators now?",
       "answers": [
-        "Answers will vary. [District of Columbia residents and residents of U.S. territories should answer that D.C. (or",
-        "the territory where the applicant lives) has no U.S. senators.]"
+        "Answers will vary. [District of Columbia residents and residents of U.S. territories should answer that D.C. (or the territory where the applicant lives) has no U.S. senators.]"
       ],
       "senior": false
     },
@@ -278,9 +278,7 @@
       "number": 29,
       "question": "Name your U.S. representative.",
       "answers": [
-        "Answers will vary. [Residents of territories with nonvoting Delegates or Resident Commissioners may provide",
-        "the name of that Delegate or Commissioner. Also acceptable is any statement that the territory has no (voting)",
-        "representatives in Congress.]"
+        "Answers will vary. [Residents of territories with nonvoting Delegates or Resident Commissioners may provide the name of that Delegate or Commissioner. Also acceptable is any statement that the territory has no (voting) representatives in Congress.]"
       ],
       "senior": false
     },
@@ -596,9 +594,7 @@
       "number": 62,
       "question": "What is the capital of your state?",
       "answers": [
-        "Answers will vary. [District of Columbia residents should answer that D.C. is not a state and does not have a",
-        "capital. Residents of U.S. territories should name the capital of the territory.]",
-        "C: Rights and Responsibilities"
+        "Answers will vary. [District of Columbia residents should answer that D.C. is not a state and does not have a capital. Residents of U.S. territories should name the capital of the territory.]"
       ],
       "senior": false
     },
@@ -715,9 +711,7 @@
       "answers": [
         "Required by law",
         "Civic duty",
-        "Makes the draft fair, if needed",
-        "AMERICAN HISTORY",
-        "A: Colonial Period and Independence"
+        "Makes the draft fair, if needed"
       ],
       "senior": false
     },
@@ -910,8 +904,7 @@
         "One of the writers of the Federalist Papers",
         "Helped establish the First Bank of the United States",
         "Aide to General George Washington",
-        "Member of the Continental Congress",
-        "B: 1800s"
+        "Member of the Continental Congress"
       ],
       "senior": false
     },
@@ -991,9 +984,8 @@
     },
     "97": {
       "number": 97,
-      "question": "What amendment says all persons born or naturalized in the United States,",
+      "question": "What amendment says all persons born or naturalized in the United States, and subject to the jurisdiction thereof, are U.S. citizens?",
       "answers": [
-        "and subject to the jurisdiction thereof, are U.S. citizens?",
         "14th Amendment"
       ],
       "senior": false
@@ -1018,8 +1010,7 @@
         "Sojourner Truth",
         "Harriet Tubman",
         "Lucretia Mott",
-        "Lucy Stone",
-        "C: Recent American History and Other Important Historical Information"
+        "Lucy Stone"
       ],
       "senior": false
     },
@@ -1151,8 +1142,7 @@
       "answers": [
         "Fought for civil rights",
         "Worked for equality for all Americans",
-        "Worked to ensure that people would “not be judged by the color of their skin, but by the content",
-        "of their character”"
+        "Worked to ensure that people would “not be judged by the color of their skin, but by the content of their character”"
       ],
       "senior": true
     },
@@ -1213,10 +1203,12 @@
         "Shawnee",
         "Sioux",
         "Teton",
-        "Tuscarora",
-        "For a complete list of tribes, please visit bia.gov."
+        "Tuscarora"
       ],
-      "senior": false
+      "senior": false,
+      "notes": [
+        "For a complete list of tribes, please visit bia.gov."
+      ]
     },
     "118": {
       "number": 118,
@@ -1228,9 +1220,7 @@
         "Airplane",
         "Assembly line",
         "Landing on the moon",
-        "Integrated circuit (IC)",
-        "SYMBOLS AND HOLIDAYS",
-        "A: Symbols"
+        "Integrated circuit (IC)"
       ],
       "senior": false
     },
@@ -1283,8 +1273,7 @@
       "question": "The Nation’s first motto was “E Pluribus Unum.” What does that mean?",
       "answers": [
         "Out of many, one",
-        "We all become one",
-        "B: Holidays"
+        "We all become one"
       ],
       "senior": false
     },
@@ -2320,3075 +2309,3092 @@
     {
       "name": "Nicholas J. Begich III",
       "state": "AK",
+      "district": "At-Large",
       "party": "Republican",
-      "url": "https://begich.house.gov",
-      "district": "At-Large"
+      "url": "https://begich.house.gov"
     },
     {
       "name": "Barry Moore",
       "state": "AL",
+      "district": "1",
       "party": "Republican",
-      "url": "https://barrymoore.house.gov",
-      "district": "1"
+      "url": "https://barrymoore.house.gov"
     },
     {
       "name": "Shomari Figures",
       "state": "AL",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://figures.house.gov",
-      "district": "2"
+      "url": "https://figures.house.gov"
     },
     {
       "name": "Mike Rogers",
       "state": "AL",
+      "district": "3",
       "party": "Republican",
-      "url": "https://mikerogers.house.gov",
-      "district": "3"
+      "url": "https://mikerogers.house.gov"
     },
     {
       "name": "Robert B. Aderholt",
       "state": "AL",
+      "district": "4",
       "party": "Republican",
-      "url": "https://aderholt.house.gov",
-      "district": "4"
+      "url": "https://aderholt.house.gov"
     },
     {
       "name": "Dale W. Strong",
       "state": "AL",
+      "district": "5",
       "party": "Republican",
-      "url": "https://strong.house.gov",
-      "district": "5"
+      "url": "https://strong.house.gov"
     },
     {
       "name": "Gary J. Palmer",
       "state": "AL",
+      "district": "6",
       "party": "Republican",
-      "url": "https://palmer.house.gov",
-      "district": "6"
+      "url": "https://palmer.house.gov"
     },
     {
       "name": "Terri A. Sewell",
       "state": "AL",
+      "district": "7",
       "party": "Democrat",
-      "url": "https://sewell.house.gov",
-      "district": "7"
+      "url": "https://sewell.house.gov"
     },
     {
       "name": "Eric A. \"Rick\" Crawford",
       "state": "AR",
+      "district": "1",
       "party": "Republican",
-      "url": "https://crawford.house.gov",
-      "district": "1"
+      "url": "https://crawford.house.gov"
     },
     {
       "name": "J. French Hill",
       "state": "AR",
+      "district": "2",
       "party": "Republican",
-      "url": "https://hill.house.gov",
-      "district": "2"
+      "url": "https://hill.house.gov"
     },
     {
       "name": "Steve Womack",
       "state": "AR",
+      "district": "3",
       "party": "Republican",
-      "url": "https://womack.house.gov",
-      "district": "3"
+      "url": "https://womack.house.gov"
     },
     {
       "name": "Bruce Westerman",
       "state": "AR",
+      "district": "4",
       "party": "Republican",
-      "url": "https://westerman.house.gov",
-      "district": "4"
+      "url": "https://westerman.house.gov"
     },
     {
       "name": "Aumua Amata Coleman Radewagen",
       "state": "AS",
+      "district": "At-Large",
       "party": "Republican",
-      "url": "https://radewagen.house.gov",
-      "district": "At-Large"
+      "url": "https://radewagen.house.gov"
     },
     {
       "name": "David Schweikert",
       "state": "AZ",
+      "district": "1",
       "party": "Republican",
-      "url": "https://schweikert.house.gov",
-      "district": "1"
+      "url": "https://schweikert.house.gov"
     },
     {
       "name": "Elijah Crane",
       "state": "AZ",
+      "district": "2",
       "party": "Republican",
-      "url": "https://crane.house.gov",
-      "district": "2"
+      "url": "https://crane.house.gov"
     },
     {
       "name": "Yassamin Ansari",
       "state": "AZ",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://ansari.house.gov",
-      "district": "3"
+      "url": "https://ansari.house.gov"
     },
     {
       "name": "Greg Stanton",
       "state": "AZ",
+      "district": "4",
       "party": "Democrat",
-      "url": "https://stanton.house.gov",
-      "district": "4"
+      "url": "https://stanton.house.gov"
     },
     {
       "name": "Andy Biggs",
       "state": "AZ",
+      "district": "5",
       "party": "Republican",
-      "url": "https://biggs.house.gov",
-      "district": "5"
+      "url": "https://biggs.house.gov"
     },
     {
       "name": "Juan Ciscomani",
       "state": "AZ",
+      "district": "6",
       "party": "Republican",
-      "url": "https://ciscomani.house.gov",
-      "district": "6"
+      "url": "https://ciscomani.house.gov"
     },
     {
       "name": "Adelita S. Grijalva",
       "state": "AZ",
+      "district": "7",
       "party": "Democrat",
-      "url": "https://grijalva.house.gov",
-      "district": "7"
+      "url": "https://grijalva.house.gov"
     },
     {
       "name": "Abraham J. Hamadeh",
       "state": "AZ",
+      "district": "8",
       "party": "Republican",
-      "url": "https://hamadeh.house.gov",
-      "district": "8"
+      "url": "https://hamadeh.house.gov"
     },
     {
       "name": "Paul A. Gosar",
       "state": "AZ",
+      "district": "9",
       "party": "Republican",
-      "url": "https://gosar.house.gov",
-      "district": "9"
+      "url": "https://gosar.house.gov"
     },
     {
       "name": "James Gallagher",
       "state": "CA",
+      "district": "1",
       "party": "Republican",
-      "url": "https://gallagher.house.gov/",
-      "district": "1"
+      "url": "https://gallagher.house.gov/"
     },
     {
       "name": "Mark DeSaulnier",
       "state": "CA",
+      "district": "10",
       "party": "Democrat",
-      "url": "https://desaulnier.house.gov",
-      "district": "10"
+      "url": "https://desaulnier.house.gov"
     },
     {
       "name": "Nancy Pelosi",
       "state": "CA",
+      "district": "11",
       "party": "Democrat",
-      "url": "https://pelosi.house.gov",
-      "district": "11"
+      "url": "https://pelosi.house.gov"
     },
     {
       "name": "Lateefah Simon",
       "state": "CA",
+      "district": "12",
       "party": "Democrat",
-      "url": "https://simon.house.gov",
-      "district": "12"
+      "url": "https://simon.house.gov"
     },
     {
       "name": "Adam Gray",
       "state": "CA",
+      "district": "13",
       "party": "Democrat",
-      "url": "https://gray.house.gov",
-      "district": "13"
+      "url": "https://gray.house.gov"
     },
     {
       "name": "Aisha Wahab",
       "state": "CA",
+      "district": "14",
       "party": "Democrat",
-      "url": "https://wahab.house.gov/",
-      "district": "14"
+      "url": "https://wahab.house.gov/"
     },
     {
       "name": "Kevin Mullin",
       "state": "CA",
+      "district": "15",
       "party": "Democrat",
-      "url": "https://kevinmullin.house.gov",
-      "district": "15"
+      "url": "https://kevinmullin.house.gov"
     },
     {
       "name": "Sam T. Liccardo",
       "state": "CA",
+      "district": "16",
       "party": "Democrat",
-      "url": "https://liccardo.house.gov",
-      "district": "16"
+      "url": "https://liccardo.house.gov"
     },
     {
       "name": "Ro Khanna",
       "state": "CA",
+      "district": "17",
       "party": "Democrat",
-      "url": "https://khanna.house.gov",
-      "district": "17"
+      "url": "https://khanna.house.gov"
     },
     {
       "name": "Zoe Lofgren",
       "state": "CA",
+      "district": "18",
       "party": "Democrat",
-      "url": "https://lofgren.house.gov",
-      "district": "18"
+      "url": "https://lofgren.house.gov"
     },
     {
       "name": "Jimmy Panetta",
       "state": "CA",
+      "district": "19",
       "party": "Democrat",
-      "url": "https://panetta.house.gov",
-      "district": "19"
+      "url": "https://panetta.house.gov"
     },
     {
       "name": "Jared Huffman",
       "state": "CA",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://huffman.house.gov",
-      "district": "2"
+      "url": "https://huffman.house.gov"
     },
     {
       "name": "Vince Fong",
       "state": "CA",
+      "district": "20",
       "party": "Republican",
-      "url": "https://fong.house.gov",
-      "district": "20"
+      "url": "https://fong.house.gov"
     },
     {
       "name": "Jim Costa",
       "state": "CA",
+      "district": "21",
       "party": "Democrat",
-      "url": "https://costa.house.gov",
-      "district": "21"
+      "url": "https://costa.house.gov"
     },
     {
       "name": "David G. Valadao",
       "state": "CA",
+      "district": "22",
       "party": "Republican",
-      "url": "https://valadao.house.gov",
-      "district": "22"
+      "url": "https://valadao.house.gov"
     },
     {
       "name": "Jay Obernolte",
       "state": "CA",
+      "district": "23",
       "party": "Republican",
-      "url": "https://obernolte.house.gov",
-      "district": "23"
+      "url": "https://obernolte.house.gov"
     },
     {
       "name": "Salud O. Carbajal",
       "state": "CA",
+      "district": "24",
       "party": "Democrat",
-      "url": "https://carbajal.house.gov",
-      "district": "24"
+      "url": "https://carbajal.house.gov"
     },
     {
       "name": "Raul Ruiz",
       "state": "CA",
+      "district": "25",
       "party": "Democrat",
-      "url": "https://ruiz.house.gov",
-      "district": "25"
+      "url": "https://ruiz.house.gov"
     },
     {
       "name": "Julia Brownley",
       "state": "CA",
+      "district": "26",
       "party": "Democrat",
-      "url": "https://juliabrownley.house.gov",
-      "district": "26"
+      "url": "https://juliabrownley.house.gov"
     },
     {
       "name": "George Whitesides",
       "state": "CA",
+      "district": "27",
       "party": "Democrat",
-      "url": "https://whitesides.house.gov",
-      "district": "27"
+      "url": "https://whitesides.house.gov"
     },
     {
       "name": "Judy Chu",
       "state": "CA",
+      "district": "28",
       "party": "Democrat",
-      "url": "https://chu.house.gov",
-      "district": "28"
+      "url": "https://chu.house.gov"
     },
     {
       "name": "Luz M. Rivas",
       "state": "CA",
+      "district": "29",
       "party": "Democrat",
-      "url": "https://rivas.house.gov",
-      "district": "29"
+      "url": "https://rivas.house.gov"
     },
     {
       "name": "Kevin Kiley",
       "state": "CA",
+      "district": "3",
       "party": "Independent",
-      "url": "https://kiley.house.gov",
-      "district": "3"
+      "url": "https://kiley.house.gov"
     },
     {
       "name": "Laura Friedman",
       "state": "CA",
+      "district": "30",
       "party": "Democrat",
-      "url": "https://friedman.house.gov",
-      "district": "30"
+      "url": "https://friedman.house.gov"
     },
     {
       "name": "Gilbert Ray Cisneros, Jr.",
       "state": "CA",
+      "district": "31",
       "party": "Democrat",
-      "url": "https://cisneros.house.gov",
-      "district": "31"
+      "url": "https://cisneros.house.gov"
     },
     {
       "name": "Brad Sherman",
       "state": "CA",
+      "district": "32",
       "party": "Democrat",
-      "url": "https://sherman.house.gov",
-      "district": "32"
+      "url": "https://sherman.house.gov"
     },
     {
       "name": "Pete Aguilar",
       "state": "CA",
+      "district": "33",
       "party": "Democrat",
-      "url": "https://aguilar.house.gov",
-      "district": "33"
+      "url": "https://aguilar.house.gov"
     },
     {
-      "name": "Jimmy Gomez",
+      "name": "Vacant (CA-34)",
       "state": "CA",
-      "party": "Democrat",
-      "url": "https://gomez.house.gov",
-      "district": "34"
+      "district": "34",
+      "party": null,
+      "url": null,
+      "vacant": true
     },
     {
       "name": "Norma J. Torres",
       "state": "CA",
+      "district": "35",
       "party": "Democrat",
-      "url": "https://torres.house.gov",
-      "district": "35"
+      "url": "https://torres.house.gov"
     },
     {
       "name": "Ted Lieu",
       "state": "CA",
+      "district": "36",
       "party": "Democrat",
-      "url": "https://lieu.house.gov",
-      "district": "36"
+      "url": "https://lieu.house.gov"
     },
     {
       "name": "Sydney Kamlager-Dove",
       "state": "CA",
+      "district": "37",
       "party": "Democrat",
-      "url": "https://kamlager-dove.house.gov",
-      "district": "37"
+      "url": "https://kamlager-dove.house.gov"
     },
     {
       "name": "Linda T. Sánchez",
       "state": "CA",
+      "district": "38",
       "party": "Democrat",
-      "url": "https://lindasanchez.house.gov",
-      "district": "38"
+      "url": "https://lindasanchez.house.gov"
     },
     {
       "name": "Mark Takano",
       "state": "CA",
+      "district": "39",
       "party": "Democrat",
-      "url": "https://takano.house.gov",
-      "district": "39"
+      "url": "https://takano.house.gov"
     },
     {
       "name": "Mike Thompson",
       "state": "CA",
+      "district": "4",
       "party": "Democrat",
-      "url": "https://mikethompson.house.gov",
-      "district": "4"
+      "url": "https://mikethompson.house.gov"
     },
     {
       "name": "Young Kim",
       "state": "CA",
+      "district": "40",
       "party": "Republican",
-      "url": "https://youngkim.house.gov",
-      "district": "40"
+      "url": "https://youngkim.house.gov"
     },
     {
       "name": "Ken Calvert",
       "state": "CA",
+      "district": "41",
       "party": "Republican",
-      "url": "https://calvert.house.gov",
-      "district": "41"
+      "url": "https://calvert.house.gov"
     },
     {
       "name": "Robert Garcia",
       "state": "CA",
+      "district": "42",
       "party": "Democrat",
-      "url": "https://robertgarcia.house.gov",
-      "district": "42"
+      "url": "https://robertgarcia.house.gov"
     },
     {
       "name": "Maxine Waters",
       "state": "CA",
+      "district": "43",
       "party": "Democrat",
-      "url": "https://waters.house.gov",
-      "district": "43"
+      "url": "https://waters.house.gov"
     },
     {
       "name": "Nanette Diaz Barragán",
       "state": "CA",
+      "district": "44",
       "party": "Democrat",
-      "url": "https://barragan.house.gov",
-      "district": "44"
+      "url": "https://barragan.house.gov"
     },
     {
       "name": "Derek Tran",
       "state": "CA",
+      "district": "45",
       "party": "Democrat",
-      "url": "https://tran.house.gov",
-      "district": "45"
+      "url": "https://tran.house.gov"
     },
     {
       "name": "J. Luis Correa",
       "state": "CA",
+      "district": "46",
       "party": "Democrat",
-      "url": "https://correa.house.gov",
-      "district": "46"
+      "url": "https://correa.house.gov"
     },
     {
       "name": "Dave Min",
       "state": "CA",
+      "district": "47",
       "party": "Democrat",
-      "url": "https://min.house.gov",
-      "district": "47"
+      "url": "https://min.house.gov"
     },
     {
       "name": "Darrell Issa",
       "state": "CA",
+      "district": "48",
       "party": "Republican",
-      "url": "https://issa.house.gov",
-      "district": "48"
+      "url": "https://issa.house.gov"
     },
     {
       "name": "Mike Levin",
       "state": "CA",
+      "district": "49",
       "party": "Democrat",
-      "url": "https://levin.house.gov",
-      "district": "49"
+      "url": "https://levin.house.gov"
     },
     {
       "name": "Tom McClintock",
       "state": "CA",
+      "district": "5",
       "party": "Republican",
-      "url": "https://mcclintock.house.gov",
-      "district": "5"
+      "url": "https://mcclintock.house.gov"
     },
     {
       "name": "Scott H. Peters",
       "state": "CA",
+      "district": "50",
       "party": "Democrat",
-      "url": "https://scottpeters.house.gov",
-      "district": "50"
+      "url": "https://scottpeters.house.gov"
     },
     {
       "name": "Sara Jacobs",
       "state": "CA",
+      "district": "51",
       "party": "Democrat",
-      "url": "https://sarajacobs.house.gov",
-      "district": "51"
+      "url": "https://sarajacobs.house.gov"
     },
     {
       "name": "Juan Vargas",
       "state": "CA",
+      "district": "52",
       "party": "Democrat",
-      "url": "https://vargas.house.gov",
-      "district": "52"
+      "url": "https://vargas.house.gov"
     },
     {
       "name": "Ami Bera",
       "state": "CA",
+      "district": "6",
       "party": "Democrat",
-      "url": "https://bera.house.gov",
-      "district": "6"
+      "url": "https://bera.house.gov"
     },
     {
       "name": "Doris O. Matsui",
       "state": "CA",
+      "district": "7",
       "party": "Democrat",
-      "url": "https://matsui.house.gov",
-      "district": "7"
+      "url": "https://matsui.house.gov"
     },
     {
       "name": "John Garamendi",
       "state": "CA",
+      "district": "8",
       "party": "Democrat",
-      "url": "https://garamendi.house.gov",
-      "district": "8"
+      "url": "https://garamendi.house.gov"
     },
     {
       "name": "Josh Harder",
       "state": "CA",
+      "district": "9",
       "party": "Democrat",
-      "url": "https://harder.house.gov",
-      "district": "9"
+      "url": "https://harder.house.gov"
     },
     {
       "name": "Diana DeGette",
       "state": "CO",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://degette.house.gov",
-      "district": "1"
+      "url": "https://degette.house.gov"
     },
     {
       "name": "Joe Neguse",
       "state": "CO",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://neguse.house.gov",
-      "district": "2"
+      "url": "https://neguse.house.gov"
     },
     {
       "name": "Jeff Hurd",
       "state": "CO",
+      "district": "3",
       "party": "Republican",
-      "url": "https://hurd.house.gov",
-      "district": "3"
+      "url": "https://hurd.house.gov"
     },
     {
       "name": "Lauren Boebert",
       "state": "CO",
+      "district": "4",
       "party": "Republican",
-      "url": "https://boebert.house.gov",
-      "district": "4"
+      "url": "https://boebert.house.gov"
     },
     {
       "name": "Jeff Crank",
       "state": "CO",
+      "district": "5",
       "party": "Republican",
-      "url": "https://crank.house.gov",
-      "district": "5"
+      "url": "https://crank.house.gov"
     },
     {
       "name": "Jason Crow",
       "state": "CO",
+      "district": "6",
       "party": "Democrat",
-      "url": "https://crow.house.gov",
-      "district": "6"
+      "url": "https://crow.house.gov"
     },
     {
       "name": "Brittany Pettersen",
       "state": "CO",
+      "district": "7",
       "party": "Democrat",
-      "url": "https://pettersen.house.gov",
-      "district": "7"
+      "url": "https://pettersen.house.gov"
     },
     {
       "name": "Gabe Evans",
       "state": "CO",
+      "district": "8",
       "party": "Republican",
-      "url": "https://gabeevans.house.gov",
-      "district": "8"
+      "url": "https://gabeevans.house.gov"
     },
     {
       "name": "John B. Larson",
       "state": "CT",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://larson.house.gov",
-      "district": "1"
+      "url": "https://larson.house.gov"
     },
     {
       "name": "Joe Courtney",
       "state": "CT",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://courtney.house.gov",
-      "district": "2"
+      "url": "https://courtney.house.gov"
     },
     {
       "name": "Rosa L. DeLauro",
       "state": "CT",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://delauro.house.gov",
-      "district": "3"
+      "url": "https://delauro.house.gov"
     },
     {
       "name": "James A. Himes",
       "state": "CT",
+      "district": "4",
       "party": "Democrat",
-      "url": "https://himes.house.gov",
-      "district": "4"
+      "url": "https://himes.house.gov"
     },
     {
       "name": "Jahana Hayes",
       "state": "CT",
+      "district": "5",
       "party": "Democrat",
-      "url": "https://hayes.house.gov",
-      "district": "5"
+      "url": "https://hayes.house.gov"
     },
     {
       "name": "Eleanor Holmes Norton",
       "state": "DC",
+      "district": "At-Large",
       "party": "Democrat",
-      "url": "https://norton.house.gov",
-      "district": "At-Large"
+      "url": "https://norton.house.gov"
     },
     {
       "name": "Sarah McBride",
       "state": "DE",
+      "district": "At-Large",
       "party": "Democrat",
-      "url": "https://mcbride.house.gov",
-      "district": "At-Large"
+      "url": "https://mcbride.house.gov"
     },
     {
       "name": "Jimmy Patronis",
       "state": "FL",
+      "district": "1",
       "party": "Republican",
-      "url": "https://patronis.house.gov",
-      "district": "1"
+      "url": "https://patronis.house.gov"
     },
     {
       "name": "Maxwell Frost",
       "state": "FL",
+      "district": "10",
       "party": "Democrat",
-      "url": "https://frost.house.gov",
-      "district": "10"
+      "url": "https://frost.house.gov"
     },
     {
       "name": "Daniel Webster",
       "state": "FL",
+      "district": "11",
       "party": "Republican",
-      "url": "https://webster.house.gov",
-      "district": "11"
+      "url": "https://webster.house.gov"
     },
     {
       "name": "Gus M. Bilirakis",
       "state": "FL",
+      "district": "12",
       "party": "Republican",
-      "url": "https://bilirakis.house.gov",
-      "district": "12"
+      "url": "https://bilirakis.house.gov"
     },
     {
       "name": "Anna Paulina Luna",
       "state": "FL",
+      "district": "13",
       "party": "Republican",
-      "url": "https://luna.house.gov",
-      "district": "13"
+      "url": "https://luna.house.gov"
     },
     {
       "name": "Kathy Castor",
       "state": "FL",
+      "district": "14",
       "party": "Democrat",
-      "url": "https://castor.house.gov",
-      "district": "14"
+      "url": "https://castor.house.gov"
     },
     {
       "name": "Laurel M. Lee",
       "state": "FL",
+      "district": "15",
       "party": "Republican",
-      "url": "https://laurellee.house.gov",
-      "district": "15"
+      "url": "https://laurellee.house.gov"
     },
     {
       "name": "Vern Buchanan",
       "state": "FL",
+      "district": "16",
       "party": "Republican",
-      "url": "https://buchanan.house.gov",
-      "district": "16"
+      "url": "https://buchanan.house.gov"
     },
     {
       "name": "W. Gregory Steube",
       "state": "FL",
+      "district": "17",
       "party": "Republican",
-      "url": "https://steube.house.gov",
-      "district": "17"
+      "url": "https://steube.house.gov"
     },
     {
       "name": "Scott Franklin",
       "state": "FL",
+      "district": "18",
       "party": "Republican",
-      "url": "https://franklin.house.gov",
-      "district": "18"
+      "url": "https://franklin.house.gov"
     },
     {
       "name": "Byron Donalds",
       "state": "FL",
+      "district": "19",
       "party": "Republican",
-      "url": "https://donalds.house.gov",
-      "district": "19"
+      "url": "https://donalds.house.gov"
     },
     {
       "name": "Neal P. Dunn",
       "state": "FL",
+      "district": "2",
       "party": "Republican",
-      "url": "https://dunn.house.gov",
-      "district": "2"
+      "url": "https://dunn.house.gov"
+    },
+    {
+      "name": "Vacant (FL-20)",
+      "state": "FL",
+      "district": "20",
+      "party": null,
+      "url": null,
+      "vacant": true
     },
     {
       "name": "Brian J. Mast",
       "state": "FL",
+      "district": "21",
       "party": "Republican",
-      "url": "https://mast.house.gov",
-      "district": "21"
+      "url": "https://mast.house.gov"
     },
     {
       "name": "Lois Frankel",
       "state": "FL",
+      "district": "22",
       "party": "Democrat",
-      "url": "https://frankel.house.gov",
-      "district": "22"
+      "url": "https://frankel.house.gov"
     },
     {
       "name": "Jared Moskowitz",
       "state": "FL",
+      "district": "23",
       "party": "Democrat",
-      "url": "https://moskowitz.house.gov",
-      "district": "23"
+      "url": "https://moskowitz.house.gov"
     },
     {
       "name": "Frederica S. Wilson",
       "state": "FL",
+      "district": "24",
       "party": "Democrat",
-      "url": "https://wilson.house.gov",
-      "district": "24"
+      "url": "https://wilson.house.gov"
     },
     {
       "name": "Debbie Wasserman Schultz",
       "state": "FL",
+      "district": "25",
       "party": "Democrat",
-      "url": "https://wassermanschultz.house.gov",
-      "district": "25"
+      "url": "https://wassermanschultz.house.gov"
     },
     {
       "name": "Mario Diaz-Balart",
       "state": "FL",
+      "district": "26",
       "party": "Republican",
-      "url": "https://mariodiazbalart.house.gov",
-      "district": "26"
+      "url": "https://mariodiazbalart.house.gov"
     },
     {
       "name": "Maria Elvira Salazar",
       "state": "FL",
+      "district": "27",
       "party": "Republican",
-      "url": "https://salazar.house.gov",
-      "district": "27"
+      "url": "https://salazar.house.gov"
     },
     {
       "name": "Carlos A. Gimenez",
       "state": "FL",
+      "district": "28",
       "party": "Republican",
-      "url": "https://gimenez.house.gov",
-      "district": "28"
+      "url": "https://gimenez.house.gov"
     },
     {
       "name": "Kat Cammack",
       "state": "FL",
+      "district": "3",
       "party": "Republican",
-      "url": "https://cammack.house.gov",
-      "district": "3"
+      "url": "https://cammack.house.gov"
     },
     {
       "name": "Aaron Bean",
       "state": "FL",
+      "district": "4",
       "party": "Republican",
-      "url": "https://bean.house.gov",
-      "district": "4"
+      "url": "https://bean.house.gov"
     },
     {
       "name": "John H. Rutherford",
       "state": "FL",
+      "district": "5",
       "party": "Republican",
-      "url": "https://rutherford.house.gov",
-      "district": "5"
+      "url": "https://rutherford.house.gov"
     },
     {
       "name": "Randy Fine",
       "state": "FL",
+      "district": "6",
       "party": "Republican",
-      "url": "https://fine.house.gov",
-      "district": "6"
+      "url": "https://fine.house.gov"
     },
     {
       "name": "Cory Mills",
       "state": "FL",
+      "district": "7",
       "party": "Republican",
-      "url": "https://mills.house.gov",
-      "district": "7"
+      "url": "https://mills.house.gov"
     },
     {
       "name": "Mike Haridopolos",
       "state": "FL",
+      "district": "8",
       "party": "Republican",
-      "url": "https://haridopolos.house.gov",
-      "district": "8"
+      "url": "https://haridopolos.house.gov"
     },
     {
       "name": "Darren Soto",
       "state": "FL",
+      "district": "9",
       "party": "Democrat",
-      "url": "https://soto.house.gov",
-      "district": "9"
+      "url": "https://soto.house.gov"
     },
     {
       "name": "Earl L. \"Buddy\" Carter",
       "state": "GA",
+      "district": "1",
       "party": "Republican",
-      "url": "https://buddycarter.house.gov",
-      "district": "1"
+      "url": "https://buddycarter.house.gov"
     },
     {
       "name": "Mike Collins",
       "state": "GA",
+      "district": "10",
       "party": "Republican",
-      "url": "https://collins.house.gov",
-      "district": "10"
+      "url": "https://collins.house.gov"
     },
     {
       "name": "Barry Loudermilk",
       "state": "GA",
+      "district": "11",
       "party": "Republican",
-      "url": "https://loudermilk.house.gov",
-      "district": "11"
+      "url": "https://loudermilk.house.gov"
     },
     {
       "name": "Rick W. Allen",
       "state": "GA",
+      "district": "12",
       "party": "Republican",
-      "url": "https://allen.house.gov",
-      "district": "12"
+      "url": "https://allen.house.gov"
     },
     {
       "name": "Everton Blair Jr.",
       "state": "GA",
+      "district": "13",
       "party": "Democrat",
-      "url": "https://blair.house.gov/",
-      "district": "13"
+      "url": "https://blair.house.gov/"
     },
     {
       "name": "Clay Fuller",
       "state": "GA",
+      "district": "14",
       "party": "Republican",
-      "url": "https://fuller.house.gov",
-      "district": "14"
+      "url": "https://fuller.house.gov"
     },
     {
       "name": "Sanford D. Bishop, Jr.",
       "state": "GA",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://bishop.house.gov",
-      "district": "2"
+      "url": "https://bishop.house.gov"
     },
     {
       "name": "Brian Jack",
       "state": "GA",
+      "district": "3",
       "party": "Republican",
-      "url": "https://jack.house.gov",
-      "district": "3"
+      "url": "https://jack.house.gov"
     },
     {
       "name": "Henry C. \"Hank\" Johnson, Jr.",
       "state": "GA",
+      "district": "4",
       "party": "Democrat",
-      "url": "https://hankjohnson.house.gov",
-      "district": "4"
+      "url": "https://hankjohnson.house.gov"
     },
     {
       "name": "Nikema Williams",
       "state": "GA",
+      "district": "5",
       "party": "Democrat",
-      "url": "https://nikemawilliams.house.gov",
-      "district": "5"
+      "url": "https://nikemawilliams.house.gov"
     },
     {
       "name": "Lucy McBath",
       "state": "GA",
+      "district": "6",
       "party": "Democrat",
-      "url": "https://mcbath.house.gov",
-      "district": "6"
+      "url": "https://mcbath.house.gov"
     },
     {
       "name": "Richard McCormick",
       "state": "GA",
+      "district": "7",
       "party": "Republican",
-      "url": "https://mccormick.house.gov",
-      "district": "7"
+      "url": "https://mccormick.house.gov"
     },
     {
       "name": "Austin Scott",
       "state": "GA",
+      "district": "8",
       "party": "Republican",
-      "url": "https://austinscott.house.gov",
-      "district": "8"
+      "url": "https://austinscott.house.gov"
     },
     {
       "name": "Andrew S. Clyde",
       "state": "GA",
+      "district": "9",
       "party": "Republican",
-      "url": "https://clyde.house.gov",
-      "district": "9"
+      "url": "https://clyde.house.gov"
     },
     {
       "name": "James C. Moylan",
       "state": "GU",
+      "district": "At-Large",
       "party": "Republican",
-      "url": "https://moylan.house.gov",
-      "district": "At-Large"
+      "url": "https://moylan.house.gov"
     },
     {
       "name": "Ed Case",
       "state": "HI",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://case.house.gov",
-      "district": "1"
+      "url": "https://case.house.gov"
     },
     {
       "name": "Jill N. Tokuda",
       "state": "HI",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://tokuda.house.gov",
-      "district": "2"
+      "url": "https://tokuda.house.gov"
     },
     {
       "name": "Mariannette Miller-Meeks",
       "state": "IA",
+      "district": "1",
       "party": "Republican",
-      "url": "https://millermeeks.house.gov",
-      "district": "1"
+      "url": "https://millermeeks.house.gov"
     },
     {
       "name": "Ashley Hinson",
       "state": "IA",
+      "district": "2",
       "party": "Republican",
-      "url": "https://hinson.house.gov",
-      "district": "2"
+      "url": "https://hinson.house.gov"
     },
     {
       "name": "Zachary Nunn",
       "state": "IA",
+      "district": "3",
       "party": "Republican",
-      "url": "https://nunn.house.gov",
-      "district": "3"
+      "url": "https://nunn.house.gov"
     },
     {
       "name": "Randy Feenstra",
       "state": "IA",
+      "district": "4",
       "party": "Republican",
-      "url": "https://feenstra.house.gov",
-      "district": "4"
+      "url": "https://feenstra.house.gov"
     },
     {
       "name": "Russ Fulcher",
       "state": "ID",
+      "district": "1",
       "party": "Republican",
-      "url": "https://fulcher.house.gov",
-      "district": "1"
+      "url": "https://fulcher.house.gov"
     },
     {
       "name": "Michael K. Simpson",
       "state": "ID",
+      "district": "2",
       "party": "Republican",
-      "url": "https://simpson.house.gov",
-      "district": "2"
+      "url": "https://simpson.house.gov"
     },
     {
       "name": "Jonathan L. Jackson",
       "state": "IL",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://jonathanjackson.house.gov",
-      "district": "1"
+      "url": "https://jonathanjackson.house.gov"
     },
     {
       "name": "Bradley Scott Schneider",
       "state": "IL",
+      "district": "10",
       "party": "Democrat",
-      "url": "https://schneider.house.gov",
-      "district": "10"
+      "url": "https://schneider.house.gov"
     },
     {
       "name": "Bill Foster",
       "state": "IL",
+      "district": "11",
       "party": "Democrat",
-      "url": "https://foster.house.gov",
-      "district": "11"
+      "url": "https://foster.house.gov"
     },
     {
       "name": "Mike Bost",
       "state": "IL",
+      "district": "12",
       "party": "Republican",
-      "url": "https://bost.house.gov",
-      "district": "12"
+      "url": "https://bost.house.gov"
     },
     {
       "name": "Nikki Budzinski",
       "state": "IL",
+      "district": "13",
       "party": "Democrat",
-      "url": "https://budzinski.house.gov",
-      "district": "13"
+      "url": "https://budzinski.house.gov"
     },
     {
       "name": "Lauren Underwood",
       "state": "IL",
+      "district": "14",
       "party": "Democrat",
-      "url": "https://underwood.house.gov",
-      "district": "14"
+      "url": "https://underwood.house.gov"
     },
     {
       "name": "Mary E. Miller",
       "state": "IL",
+      "district": "15",
       "party": "Republican",
-      "url": "https://marymiller.house.gov",
-      "district": "15"
+      "url": "https://marymiller.house.gov"
     },
     {
       "name": "Darin LaHood",
       "state": "IL",
+      "district": "16",
       "party": "Republican",
-      "url": "https://lahood.house.gov",
-      "district": "16"
+      "url": "https://lahood.house.gov"
     },
     {
       "name": "Eric Sorensen",
       "state": "IL",
+      "district": "17",
       "party": "Democrat",
-      "url": "https://sorensen.house.gov",
-      "district": "17"
+      "url": "https://sorensen.house.gov"
     },
     {
       "name": "Robin L. Kelly",
       "state": "IL",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://robinkelly.house.gov",
-      "district": "2"
+      "url": "https://robinkelly.house.gov"
     },
     {
       "name": "Delia C. Ramirez",
       "state": "IL",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://ramirez.house.gov",
-      "district": "3"
+      "url": "https://ramirez.house.gov"
     },
     {
       "name": "Jesús G. \"Chuy\" García",
       "state": "IL",
+      "district": "4",
       "party": "Democrat",
-      "url": "https://chuygarcia.house.gov",
-      "district": "4"
+      "url": "https://chuygarcia.house.gov"
     },
     {
       "name": "Mike Quigley",
       "state": "IL",
+      "district": "5",
       "party": "Democrat",
-      "url": "https://quigley.house.gov",
-      "district": "5"
+      "url": "https://quigley.house.gov"
     },
     {
       "name": "Sean Casten",
       "state": "IL",
+      "district": "6",
       "party": "Democrat",
-      "url": "https://casten.house.gov",
-      "district": "6"
+      "url": "https://casten.house.gov"
     },
     {
       "name": "Danny K. Davis",
       "state": "IL",
+      "district": "7",
       "party": "Democrat",
-      "url": "https://davis.house.gov",
-      "district": "7"
+      "url": "https://davis.house.gov"
     },
     {
       "name": "Raja Krishnamoorthi",
       "state": "IL",
+      "district": "8",
       "party": "Democrat",
-      "url": "https://krishnamoorthi.house.gov",
-      "district": "8"
+      "url": "https://krishnamoorthi.house.gov"
     },
     {
       "name": "Janice D. Schakowsky",
       "state": "IL",
+      "district": "9",
       "party": "Democrat",
-      "url": "https://schakowsky.house.gov",
-      "district": "9"
+      "url": "https://schakowsky.house.gov"
     },
     {
       "name": "Frank J. Mrvan",
       "state": "IN",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://mrvan.house.gov",
-      "district": "1"
+      "url": "https://mrvan.house.gov"
     },
     {
       "name": "Rudy Yakym III",
       "state": "IN",
+      "district": "2",
       "party": "Republican",
-      "url": "https://yakym.house.gov",
-      "district": "2"
+      "url": "https://yakym.house.gov"
     },
     {
       "name": "Marlin A. Stutzman",
       "state": "IN",
+      "district": "3",
       "party": "Republican",
-      "url": "https://stutzman.house.gov",
-      "district": "3"
+      "url": "https://stutzman.house.gov"
     },
     {
       "name": "James R. Baird",
       "state": "IN",
+      "district": "4",
       "party": "Republican",
-      "url": "https://baird.house.gov",
-      "district": "4"
+      "url": "https://baird.house.gov"
     },
     {
       "name": "Victoria Spartz",
       "state": "IN",
+      "district": "5",
       "party": "Republican",
-      "url": "https://spartz.house.gov",
-      "district": "5"
+      "url": "https://spartz.house.gov"
     },
     {
       "name": "Jefferson Shreve",
       "state": "IN",
+      "district": "6",
       "party": "Republican",
-      "url": "https://shreve.house.gov",
-      "district": "6"
+      "url": "https://shreve.house.gov"
     },
     {
       "name": "André Carson",
       "state": "IN",
+      "district": "7",
       "party": "Democrat",
-      "url": "https://carson.house.gov",
-      "district": "7"
+      "url": "https://carson.house.gov"
     },
     {
       "name": "Mark B. Messmer",
       "state": "IN",
+      "district": "8",
       "party": "Republican",
-      "url": "https://messmer.house.gov",
-      "district": "8"
+      "url": "https://messmer.house.gov"
     },
     {
       "name": "Erin Houchin",
       "state": "IN",
+      "district": "9",
       "party": "Republican",
-      "url": "https://houchin.house.gov",
-      "district": "9"
+      "url": "https://houchin.house.gov"
     },
     {
       "name": "Tracey Mann",
       "state": "KS",
+      "district": "1",
       "party": "Republican",
-      "url": "https://mann.house.gov",
-      "district": "1"
+      "url": "https://mann.house.gov"
     },
     {
       "name": "Derek Schmidt",
       "state": "KS",
+      "district": "2",
       "party": "Republican",
-      "url": "https://schmidt.house.gov",
-      "district": "2"
+      "url": "https://schmidt.house.gov"
     },
     {
       "name": "Sharice Davids",
       "state": "KS",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://davids.house.gov",
-      "district": "3"
+      "url": "https://davids.house.gov"
     },
     {
       "name": "Ron Estes",
       "state": "KS",
+      "district": "4",
       "party": "Republican",
-      "url": "https://estes.house.gov",
-      "district": "4"
+      "url": "https://estes.house.gov"
     },
     {
       "name": "James Comer",
       "state": "KY",
+      "district": "1",
       "party": "Republican",
-      "url": "https://comer.house.gov",
-      "district": "1"
+      "url": "https://comer.house.gov"
     },
     {
       "name": "Brett Guthrie",
       "state": "KY",
+      "district": "2",
       "party": "Republican",
-      "url": "https://guthrie.house.gov",
-      "district": "2"
+      "url": "https://guthrie.house.gov"
     },
     {
       "name": "Morgan McGarvey",
       "state": "KY",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://mcgarvey.house.gov",
-      "district": "3"
+      "url": "https://mcgarvey.house.gov"
     },
     {
       "name": "Thomas Massie",
       "state": "KY",
+      "district": "4",
       "party": "Republican",
-      "url": "https://massie.house.gov",
-      "district": "4"
+      "url": "https://massie.house.gov"
     },
     {
       "name": "Harold Rogers",
       "state": "KY",
+      "district": "5",
       "party": "Republican",
-      "url": "https://halrogers.house.gov",
-      "district": "5"
+      "url": "https://halrogers.house.gov"
     },
     {
       "name": "Andy Barr",
       "state": "KY",
+      "district": "6",
       "party": "Republican",
-      "url": "https://barr.house.gov",
-      "district": "6"
+      "url": "https://barr.house.gov"
     },
     {
       "name": "Steve Scalise",
       "state": "LA",
+      "district": "1",
       "party": "Republican",
-      "url": "https://scalise.house.gov",
-      "district": "1"
+      "url": "https://scalise.house.gov"
     },
     {
       "name": "Troy A. Carter",
       "state": "LA",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://troycarter.house.gov",
-      "district": "2"
+      "url": "https://troycarter.house.gov"
     },
     {
       "name": "Clay Higgins",
       "state": "LA",
+      "district": "3",
       "party": "Republican",
-      "url": "https://clayhiggins.house.gov",
-      "district": "3"
+      "url": "https://clayhiggins.house.gov"
     },
     {
       "name": "Mike Johnson",
       "state": "LA",
+      "district": "4",
       "party": "Republican",
-      "url": "https://mikejohnson.house.gov",
-      "district": "4"
+      "url": "https://mikejohnson.house.gov"
     },
     {
       "name": "Julia Letlow",
       "state": "LA",
+      "district": "5",
       "party": "Republican",
-      "url": "https://letlow.house.gov",
-      "district": "5"
+      "url": "https://letlow.house.gov"
     },
     {
       "name": "Cleo Fields",
       "state": "LA",
+      "district": "6",
       "party": "Democrat",
-      "url": "https://fields.house.gov",
-      "district": "6"
+      "url": "https://fields.house.gov"
     },
     {
       "name": "Richard E. Neal",
       "state": "MA",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://neal.house.gov",
-      "district": "1"
+      "url": "https://neal.house.gov"
     },
     {
       "name": "James P. McGovern",
       "state": "MA",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://mcgovern.house.gov",
-      "district": "2"
+      "url": "https://mcgovern.house.gov"
     },
     {
       "name": "Lori Trahan",
       "state": "MA",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://trahan.house.gov",
-      "district": "3"
+      "url": "https://trahan.house.gov"
     },
     {
       "name": "Jake Auchincloss",
       "state": "MA",
+      "district": "4",
       "party": "Democrat",
-      "url": "https://auchincloss.house.gov",
-      "district": "4"
+      "url": "https://auchincloss.house.gov"
     },
     {
       "name": "Katherine M. Clark",
       "state": "MA",
+      "district": "5",
       "party": "Democrat",
-      "url": "https://katherineclark.house.gov",
-      "district": "5"
+      "url": "https://katherineclark.house.gov"
     },
     {
       "name": "Seth Moulton",
       "state": "MA",
+      "district": "6",
       "party": "Democrat",
-      "url": "https://moulton.house.gov",
-      "district": "6"
+      "url": "https://moulton.house.gov"
     },
     {
       "name": "Ayanna Pressley",
       "state": "MA",
+      "district": "7",
       "party": "Democrat",
-      "url": "https://pressley.house.gov",
-      "district": "7"
+      "url": "https://pressley.house.gov"
     },
     {
       "name": "Stephen F. Lynch",
       "state": "MA",
+      "district": "8",
       "party": "Democrat",
-      "url": "https://lynch.house.gov",
-      "district": "8"
+      "url": "https://lynch.house.gov"
     },
     {
       "name": "William R. Keating",
       "state": "MA",
+      "district": "9",
       "party": "Democrat",
-      "url": "https://keating.house.gov",
-      "district": "9"
+      "url": "https://keating.house.gov"
     },
     {
       "name": "Andy Harris",
       "state": "MD",
+      "district": "1",
       "party": "Republican",
-      "url": "https://harris.house.gov",
-      "district": "1"
+      "url": "https://harris.house.gov"
     },
     {
       "name": "Johnny Olszewski, Jr.",
       "state": "MD",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://olszewski.house.gov",
-      "district": "2"
+      "url": "https://olszewski.house.gov"
     },
     {
       "name": "Sarah Elfreth",
       "state": "MD",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://elfreth.house.gov",
-      "district": "3"
+      "url": "https://elfreth.house.gov"
     },
     {
       "name": "Glenn Ivey",
       "state": "MD",
+      "district": "4",
       "party": "Democrat",
-      "url": "https://ivey.house.gov",
-      "district": "4"
+      "url": "https://ivey.house.gov"
     },
     {
       "name": "Steny H. Hoyer",
       "state": "MD",
+      "district": "5",
       "party": "Democrat",
-      "url": "https://hoyer.house.gov",
-      "district": "5"
+      "url": "https://hoyer.house.gov"
     },
     {
       "name": "April McClain Delaney",
       "state": "MD",
+      "district": "6",
       "party": "Democrat",
-      "url": "https://mcclaindelaney.house.gov",
-      "district": "6"
+      "url": "https://mcclaindelaney.house.gov"
     },
     {
       "name": "Kweisi Mfume",
       "state": "MD",
+      "district": "7",
       "party": "Democrat",
-      "url": "https://mfume.house.gov",
-      "district": "7"
+      "url": "https://mfume.house.gov"
     },
     {
       "name": "Jamie Raskin",
       "state": "MD",
+      "district": "8",
       "party": "Democrat",
-      "url": "https://raskin.house.gov",
-      "district": "8"
+      "url": "https://raskin.house.gov"
     },
     {
       "name": "Chellie Pingree",
       "state": "ME",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://pingree.house.gov",
-      "district": "1"
+      "url": "https://pingree.house.gov"
     },
     {
       "name": "Jared F. Golden",
       "state": "ME",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://golden.house.gov",
-      "district": "2"
+      "url": "https://golden.house.gov"
     },
     {
       "name": "Jack Bergman",
       "state": "MI",
+      "district": "1",
       "party": "Republican",
-      "url": "https://bergman.house.gov",
-      "district": "1"
+      "url": "https://bergman.house.gov"
     },
     {
       "name": "John James",
       "state": "MI",
+      "district": "10",
       "party": "Republican",
-      "url": "https://james.house.gov",
-      "district": "10"
+      "url": "https://james.house.gov"
     },
     {
       "name": "Haley M. Stevens",
       "state": "MI",
+      "district": "11",
       "party": "Democrat",
-      "url": "https://stevens.house.gov",
-      "district": "11"
+      "url": "https://stevens.house.gov"
     },
     {
       "name": "Rashida Tlaib",
       "state": "MI",
+      "district": "12",
       "party": "Democrat",
-      "url": "https://tlaib.house.gov",
-      "district": "12"
+      "url": "https://tlaib.house.gov"
     },
     {
       "name": "Shri Thanedar",
       "state": "MI",
+      "district": "13",
       "party": "Democrat",
-      "url": "https://thanedar.house.gov",
-      "district": "13"
+      "url": "https://thanedar.house.gov"
     },
     {
       "name": "John R. Moolenaar",
       "state": "MI",
+      "district": "2",
       "party": "Republican",
-      "url": "https://moolenaar.house.gov",
-      "district": "2"
+      "url": "https://moolenaar.house.gov"
     },
     {
       "name": "Hillary J. Scholten",
       "state": "MI",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://scholten.house.gov",
-      "district": "3"
+      "url": "https://scholten.house.gov"
     },
     {
       "name": "Bill Huizenga",
       "state": "MI",
+      "district": "4",
       "party": "Republican",
-      "url": "https://huizenga.house.gov",
-      "district": "4"
+      "url": "https://huizenga.house.gov"
     },
     {
       "name": "Tim Walberg",
       "state": "MI",
+      "district": "5",
       "party": "Republican",
-      "url": "https://walberg.house.gov",
-      "district": "5"
+      "url": "https://walberg.house.gov"
     },
     {
       "name": "Debbie Dingell",
       "state": "MI",
+      "district": "6",
       "party": "Democrat",
-      "url": "https://debbiedingell.house.gov",
-      "district": "6"
+      "url": "https://debbiedingell.house.gov"
     },
     {
       "name": "Tom Barrett",
       "state": "MI",
+      "district": "7",
       "party": "Republican",
-      "url": "https://barrett.house.gov",
-      "district": "7"
+      "url": "https://barrett.house.gov"
     },
     {
       "name": "Kristen McDonald Rivet",
       "state": "MI",
+      "district": "8",
       "party": "Democrat",
-      "url": "https://mcdonaldrivet.house.gov",
-      "district": "8"
+      "url": "https://mcdonaldrivet.house.gov"
     },
     {
       "name": "Lisa C. McClain",
       "state": "MI",
+      "district": "9",
       "party": "Republican",
-      "url": "https://mcclain.house.gov",
-      "district": "9"
+      "url": "https://mcclain.house.gov"
     },
     {
       "name": "Brad Finstad",
       "state": "MN",
+      "district": "1",
       "party": "Republican",
-      "url": "https://finstad.house.gov",
-      "district": "1"
+      "url": "https://finstad.house.gov"
     },
     {
       "name": "Angie Craig",
       "state": "MN",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://craig.house.gov",
-      "district": "2"
+      "url": "https://craig.house.gov"
     },
     {
       "name": "Kelly Morrison",
       "state": "MN",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://morrison.house.gov",
-      "district": "3"
+      "url": "https://morrison.house.gov"
     },
     {
       "name": "Betty McCollum",
       "state": "MN",
+      "district": "4",
       "party": "Democrat",
-      "url": "https://mccollum.house.gov",
-      "district": "4"
+      "url": "https://mccollum.house.gov"
     },
     {
       "name": "Ilhan Omar",
       "state": "MN",
+      "district": "5",
       "party": "Democrat",
-      "url": "https://omar.house.gov",
-      "district": "5"
+      "url": "https://omar.house.gov"
     },
     {
       "name": "Tom Emmer",
       "state": "MN",
+      "district": "6",
       "party": "Republican",
-      "url": "https://emmer.house.gov",
-      "district": "6"
+      "url": "https://emmer.house.gov"
     },
     {
       "name": "Michelle Fischbach",
       "state": "MN",
+      "district": "7",
       "party": "Republican",
-      "url": "https://fischbach.house.gov",
-      "district": "7"
+      "url": "https://fischbach.house.gov"
     },
     {
       "name": "Pete Stauber",
       "state": "MN",
+      "district": "8",
       "party": "Republican",
-      "url": "https://stauber.house.gov",
-      "district": "8"
+      "url": "https://stauber.house.gov"
     },
     {
       "name": "Wesley Bell",
       "state": "MO",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://bell.house.gov",
-      "district": "1"
+      "url": "https://bell.house.gov"
     },
     {
       "name": "Ann Wagner",
       "state": "MO",
+      "district": "2",
       "party": "Republican",
-      "url": "https://wagner.house.gov",
-      "district": "2"
+      "url": "https://wagner.house.gov"
     },
     {
       "name": "Robert F. Onder, Jr.",
       "state": "MO",
+      "district": "3",
       "party": "Republican",
-      "url": "https://onder.house.gov",
-      "district": "3"
+      "url": "https://onder.house.gov"
     },
     {
       "name": "Mark Alford",
       "state": "MO",
+      "district": "4",
       "party": "Republican",
-      "url": "https://alford.house.gov",
-      "district": "4"
+      "url": "https://alford.house.gov"
     },
     {
       "name": "Emanuel Cleaver",
       "state": "MO",
+      "district": "5",
       "party": "Democrat",
-      "url": "https://cleaver.house.gov",
-      "district": "5"
+      "url": "https://cleaver.house.gov"
     },
     {
       "name": "Sam Graves",
       "state": "MO",
+      "district": "6",
       "party": "Republican",
-      "url": "https://graves.house.gov",
-      "district": "6"
+      "url": "https://graves.house.gov"
     },
     {
       "name": "Eric Burlison",
       "state": "MO",
+      "district": "7",
       "party": "Republican",
-      "url": "https://burlison.house.gov",
-      "district": "7"
+      "url": "https://burlison.house.gov"
     },
     {
       "name": "Jason Smith",
       "state": "MO",
+      "district": "8",
       "party": "Republican",
-      "url": "https://jasonsmith.house.gov",
-      "district": "8"
+      "url": "https://jasonsmith.house.gov"
     },
     {
       "name": "Kimberlyn King-Hinds",
       "state": "MP",
+      "district": "At-Large",
       "party": "Republican",
-      "url": "https://king-hinds.house.gov",
-      "district": "At-Large"
+      "url": "https://king-hinds.house.gov"
     },
     {
       "name": "Trent Kelly",
       "state": "MS",
+      "district": "1",
       "party": "Republican",
-      "url": "https://trentkelly.house.gov",
-      "district": "1"
+      "url": "https://trentkelly.house.gov"
     },
     {
       "name": "Bennie G. Thompson",
       "state": "MS",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://benniethompson.house.gov",
-      "district": "2"
+      "url": "https://benniethompson.house.gov"
     },
     {
       "name": "Michael Guest",
       "state": "MS",
+      "district": "3",
       "party": "Republican",
-      "url": "https://guest.house.gov",
-      "district": "3"
+      "url": "https://guest.house.gov"
     },
     {
       "name": "Mike Ezell",
       "state": "MS",
+      "district": "4",
       "party": "Republican",
-      "url": "https://ezell.house.gov",
-      "district": "4"
+      "url": "https://ezell.house.gov"
     },
     {
       "name": "Ryan K. Zinke",
       "state": "MT",
+      "district": "1",
       "party": "Republican",
-      "url": "https://zinke.house.gov",
-      "district": "1"
+      "url": "https://zinke.house.gov"
     },
     {
       "name": "Troy Downing",
       "state": "MT",
+      "district": "2",
       "party": "Republican",
-      "url": "https://downing.house.gov",
-      "district": "2"
+      "url": "https://downing.house.gov"
     },
     {
       "name": "Donald G. Davis",
       "state": "NC",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://dondavis.house.gov",
-      "district": "1"
+      "url": "https://dondavis.house.gov"
     },
     {
       "name": "Pat Harrigan",
       "state": "NC",
+      "district": "10",
       "party": "Republican",
-      "url": "https://harrigan.house.gov",
-      "district": "10"
+      "url": "https://harrigan.house.gov"
     },
     {
       "name": "Chuck Edwards",
       "state": "NC",
+      "district": "11",
       "party": "Republican",
-      "url": "https://edwards.house.gov",
-      "district": "11"
+      "url": "https://edwards.house.gov"
     },
     {
       "name": "Alma S. Adams",
       "state": "NC",
+      "district": "12",
       "party": "Democrat",
-      "url": "https://adams.house.gov",
-      "district": "12"
+      "url": "https://adams.house.gov"
     },
     {
       "name": "Brad Knott",
       "state": "NC",
+      "district": "13",
       "party": "Republican",
-      "url": "https://knott.house.gov",
-      "district": "13"
+      "url": "https://knott.house.gov"
     },
     {
       "name": "Tim Moore",
       "state": "NC",
+      "district": "14",
       "party": "Republican",
-      "url": "https://timmoore.house.gov",
-      "district": "14"
+      "url": "https://timmoore.house.gov"
     },
     {
       "name": "Deborah K. Ross",
       "state": "NC",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://ross.house.gov",
-      "district": "2"
+      "url": "https://ross.house.gov"
     },
     {
       "name": "Gregory F. Murphy",
       "state": "NC",
+      "district": "3",
       "party": "Republican",
-      "url": "https://murphy.house.gov",
-      "district": "3"
+      "url": "https://murphy.house.gov"
     },
     {
       "name": "Valerie P. Foushee",
       "state": "NC",
+      "district": "4",
       "party": "Democrat",
-      "url": "https://foushee.house.gov",
-      "district": "4"
+      "url": "https://foushee.house.gov"
     },
     {
       "name": "Virginia Foxx",
       "state": "NC",
+      "district": "5",
       "party": "Republican",
-      "url": "https://foxx.house.gov",
-      "district": "5"
+      "url": "https://foxx.house.gov"
     },
     {
       "name": "Addison P. McDowell",
       "state": "NC",
+      "district": "6",
       "party": "Republican",
-      "url": "https://mcdowell.house.gov",
-      "district": "6"
+      "url": "https://mcdowell.house.gov"
     },
     {
       "name": "David Rouzer",
       "state": "NC",
+      "district": "7",
       "party": "Republican",
-      "url": "https://rouzer.house.gov",
-      "district": "7"
+      "url": "https://rouzer.house.gov"
     },
     {
       "name": "Mark Harris",
       "state": "NC",
+      "district": "8",
       "party": "Republican",
-      "url": "https://markharris.house.gov",
-      "district": "8"
+      "url": "https://markharris.house.gov"
     },
     {
       "name": "Richard Hudson",
       "state": "NC",
+      "district": "9",
       "party": "Republican",
-      "url": "https://hudson.house.gov",
-      "district": "9"
+      "url": "https://hudson.house.gov"
     },
     {
       "name": "Julie Fedorchak",
       "state": "ND",
+      "district": "At-Large",
       "party": "Republican",
-      "url": "https://fedorchak.house.gov",
-      "district": "At-Large"
+      "url": "https://fedorchak.house.gov"
     },
     {
       "name": "Mike Flood",
       "state": "NE",
+      "district": "1",
       "party": "Republican",
-      "url": "https://flood.house.gov",
-      "district": "1"
+      "url": "https://flood.house.gov"
     },
     {
       "name": "Don Bacon",
       "state": "NE",
+      "district": "2",
       "party": "Republican",
-      "url": "https://bacon.house.gov",
-      "district": "2"
+      "url": "https://bacon.house.gov"
     },
     {
       "name": "Adrian Smith",
       "state": "NE",
+      "district": "3",
       "party": "Republican",
-      "url": "https://adriansmith.house.gov",
-      "district": "3"
+      "url": "https://adriansmith.house.gov"
     },
     {
       "name": "Chris Pappas",
       "state": "NH",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://pappas.house.gov",
-      "district": "1"
+      "url": "https://pappas.house.gov"
     },
     {
       "name": "Maggie Goodlander",
       "state": "NH",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://goodlander.house.gov",
-      "district": "2"
+      "url": "https://goodlander.house.gov"
     },
     {
       "name": "Donald Norcross",
       "state": "NJ",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://norcross.house.gov",
-      "district": "1"
+      "url": "https://norcross.house.gov"
     },
     {
       "name": "LaMonica McIver",
       "state": "NJ",
+      "district": "10",
       "party": "Democrat",
-      "url": "https://mciver.house.gov",
-      "district": "10"
+      "url": "https://mciver.house.gov"
     },
     {
       "name": "Analilia Mejia",
       "state": "NJ",
+      "district": "11",
       "party": "Democrat",
-      "url": "https://mejia.house.gov",
-      "district": "11"
+      "url": "https://mejia.house.gov"
     },
     {
       "name": "Bonnie Watson Coleman",
       "state": "NJ",
+      "district": "12",
       "party": "Democrat",
-      "url": "https://watsoncoleman.house.gov",
-      "district": "12"
+      "url": "https://watsoncoleman.house.gov"
     },
     {
       "name": "Jefferson Van Drew",
       "state": "NJ",
+      "district": "2",
       "party": "Republican",
-      "url": "https://vandrew.house.gov",
-      "district": "2"
+      "url": "https://vandrew.house.gov"
     },
     {
       "name": "Herbert C. Conaway, Jr.",
       "state": "NJ",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://conaway.house.gov",
-      "district": "3"
+      "url": "https://conaway.house.gov"
     },
     {
       "name": "Christopher H. Smith",
       "state": "NJ",
+      "district": "4",
       "party": "Republican",
-      "url": "https://chrissmith.house.gov",
-      "district": "4"
+      "url": "https://chrissmith.house.gov"
     },
     {
       "name": "Josh Gottheimer",
       "state": "NJ",
+      "district": "5",
       "party": "Democrat",
-      "url": "https://gottheimer.house.gov",
-      "district": "5"
+      "url": "https://gottheimer.house.gov"
     },
     {
       "name": "Frank Pallone, Jr.",
       "state": "NJ",
+      "district": "6",
       "party": "Democrat",
-      "url": "https://pallone.house.gov",
-      "district": "6"
+      "url": "https://pallone.house.gov"
     },
     {
       "name": "Thomas H. Kean, Jr.",
       "state": "NJ",
+      "district": "7",
       "party": "Republican",
-      "url": "https://kean.house.gov",
-      "district": "7"
+      "url": "https://kean.house.gov"
     },
     {
       "name": "Robert Menendez",
       "state": "NJ",
+      "district": "8",
       "party": "Democrat",
-      "url": "https://menendez.house.gov",
-      "district": "8"
+      "url": "https://menendez.house.gov"
     },
     {
       "name": "Nellie Pou",
       "state": "NJ",
+      "district": "9",
       "party": "Democrat",
-      "url": "https://pou.house.gov",
-      "district": "9"
+      "url": "https://pou.house.gov"
     },
     {
       "name": "Melanie A. Stansbury",
       "state": "NM",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://stansbury.house.gov",
-      "district": "1"
+      "url": "https://stansbury.house.gov"
     },
     {
       "name": "Gabe Vasquez",
       "state": "NM",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://vasquez.house.gov",
-      "district": "2"
+      "url": "https://vasquez.house.gov"
     },
     {
       "name": "Teresa Leger Fernandez",
       "state": "NM",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://fernandez.house.gov",
-      "district": "3"
+      "url": "https://fernandez.house.gov"
     },
     {
       "name": "Dina Titus",
       "state": "NV",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://titus.house.gov",
-      "district": "1"
+      "url": "https://titus.house.gov"
     },
     {
       "name": "Mark E. Amodei",
       "state": "NV",
+      "district": "2",
       "party": "Republican",
-      "url": "https://amodei.house.gov",
-      "district": "2"
+      "url": "https://amodei.house.gov"
     },
     {
       "name": "Susie Lee",
       "state": "NV",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://susielee.house.gov",
-      "district": "3"
+      "url": "https://susielee.house.gov"
     },
     {
       "name": "Steven Horsford",
       "state": "NV",
+      "district": "4",
       "party": "Democrat",
-      "url": "https://horsford.house.gov",
-      "district": "4"
+      "url": "https://horsford.house.gov"
     },
     {
       "name": "Nick LaLota",
       "state": "NY",
+      "district": "1",
       "party": "Republican",
-      "url": "https://lalota.house.gov",
-      "district": "1"
+      "url": "https://lalota.house.gov"
     },
     {
       "name": "Daniel S. Goldman",
       "state": "NY",
+      "district": "10",
       "party": "Democrat",
-      "url": "https://goldman.house.gov",
-      "district": "10"
+      "url": "https://goldman.house.gov"
     },
     {
       "name": "Nicole Malliotakis",
       "state": "NY",
+      "district": "11",
       "party": "Republican",
-      "url": "https://malliotakis.house.gov",
-      "district": "11"
+      "url": "https://malliotakis.house.gov"
     },
     {
       "name": "Jerrold Nadler",
       "state": "NY",
+      "district": "12",
       "party": "Democrat",
-      "url": "https://nadler.house.gov",
-      "district": "12"
+      "url": "https://nadler.house.gov"
     },
     {
       "name": "Adriano Espaillat",
       "state": "NY",
+      "district": "13",
       "party": "Democrat",
-      "url": "https://espaillat.house.gov",
-      "district": "13"
+      "url": "https://espaillat.house.gov"
     },
     {
       "name": "Alexandria Ocasio-Cortez",
       "state": "NY",
+      "district": "14",
       "party": "Democrat",
-      "url": "https://ocasio-cortez.house.gov",
-      "district": "14"
+      "url": "https://ocasio-cortez.house.gov"
     },
     {
       "name": "Ritchie Torres",
       "state": "NY",
+      "district": "15",
       "party": "Democrat",
-      "url": "https://ritchietorres.house.gov",
-      "district": "15"
+      "url": "https://ritchietorres.house.gov"
     },
     {
       "name": "George Latimer",
       "state": "NY",
+      "district": "16",
       "party": "Democrat",
-      "url": "https://latimer.house.gov",
-      "district": "16"
+      "url": "https://latimer.house.gov"
     },
     {
       "name": "Michael Lawler",
       "state": "NY",
+      "district": "17",
       "party": "Republican",
-      "url": "https://lawler.house.gov",
-      "district": "17"
+      "url": "https://lawler.house.gov"
     },
     {
       "name": "Patrick Ryan",
       "state": "NY",
+      "district": "18",
       "party": "Democrat",
-      "url": "https://patryan.house.gov",
-      "district": "18"
+      "url": "https://patryan.house.gov"
     },
     {
       "name": "Josh Riley",
       "state": "NY",
+      "district": "19",
       "party": "Democrat",
-      "url": "https://riley.house.gov",
-      "district": "19"
+      "url": "https://riley.house.gov"
     },
     {
       "name": "Andrew R. Garbarino",
       "state": "NY",
+      "district": "2",
       "party": "Republican",
-      "url": "https://garbarino.house.gov",
-      "district": "2"
+      "url": "https://garbarino.house.gov"
     },
     {
       "name": "Paul Tonko",
       "state": "NY",
+      "district": "20",
       "party": "Democrat",
-      "url": "https://tonko.house.gov",
-      "district": "20"
+      "url": "https://tonko.house.gov"
     },
     {
       "name": "Elise M. Stefanik",
       "state": "NY",
+      "district": "21",
       "party": "Republican",
-      "url": "https://stefanik.house.gov",
-      "district": "21"
+      "url": "https://stefanik.house.gov"
     },
     {
       "name": "John W. Mannion",
       "state": "NY",
+      "district": "22",
       "party": "Democrat",
-      "url": "https://mannion.house.gov",
-      "district": "22"
+      "url": "https://mannion.house.gov"
     },
     {
       "name": "Nicholas A. Langworthy",
       "state": "NY",
+      "district": "23",
       "party": "Republican",
-      "url": "https://langworthy.house.gov",
-      "district": "23"
+      "url": "https://langworthy.house.gov"
     },
     {
       "name": "Claudia Tenney",
       "state": "NY",
+      "district": "24",
       "party": "Republican",
-      "url": "https://tenney.house.gov",
-      "district": "24"
+      "url": "https://tenney.house.gov"
     },
     {
       "name": "Joseph D. Morelle",
       "state": "NY",
+      "district": "25",
       "party": "Democrat",
-      "url": "https://morelle.house.gov",
-      "district": "25"
+      "url": "https://morelle.house.gov"
     },
     {
       "name": "Timothy M. Kennedy",
       "state": "NY",
+      "district": "26",
       "party": "Democrat",
-      "url": "https://kennedy.house.gov",
-      "district": "26"
+      "url": "https://kennedy.house.gov"
     },
     {
       "name": "Thomas R. Suozzi",
       "state": "NY",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://suozzi.house.gov",
-      "district": "3"
+      "url": "https://suozzi.house.gov"
     },
     {
       "name": "Laura Gillen",
       "state": "NY",
+      "district": "4",
       "party": "Democrat",
-      "url": "https://gillen.house.gov",
-      "district": "4"
+      "url": "https://gillen.house.gov"
     },
     {
       "name": "Gregory W. Meeks",
       "state": "NY",
+      "district": "5",
       "party": "Democrat",
-      "url": "https://meeks.house.gov",
-      "district": "5"
+      "url": "https://meeks.house.gov"
     },
     {
       "name": "Grace Meng",
       "state": "NY",
+      "district": "6",
       "party": "Democrat",
-      "url": "https://meng.house.gov",
-      "district": "6"
+      "url": "https://meng.house.gov"
     },
     {
       "name": "Nydia M. Velázquez",
       "state": "NY",
+      "district": "7",
       "party": "Democrat",
-      "url": "https://velazquez.house.gov",
-      "district": "7"
+      "url": "https://velazquez.house.gov"
     },
     {
       "name": "Hakeem S. Jeffries",
       "state": "NY",
+      "district": "8",
       "party": "Democrat",
-      "url": "https://jeffries.house.gov",
-      "district": "8"
+      "url": "https://jeffries.house.gov"
     },
     {
       "name": "Yvette D. Clarke",
       "state": "NY",
+      "district": "9",
       "party": "Democrat",
-      "url": "https://clarke.house.gov",
-      "district": "9"
+      "url": "https://clarke.house.gov"
     },
     {
       "name": "Greg Landsman",
       "state": "OH",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://landsman.house.gov",
-      "district": "1"
+      "url": "https://landsman.house.gov"
     },
     {
       "name": "Michael R. Turner",
       "state": "OH",
+      "district": "10",
       "party": "Republican",
-      "url": "https://turner.house.gov",
-      "district": "10"
+      "url": "https://turner.house.gov"
     },
     {
       "name": "Shontel M. Brown",
       "state": "OH",
+      "district": "11",
       "party": "Democrat",
-      "url": "https://shontelbrown.house.gov",
-      "district": "11"
+      "url": "https://shontelbrown.house.gov"
     },
     {
       "name": "Troy Balderson",
       "state": "OH",
+      "district": "12",
       "party": "Republican",
-      "url": "https://balderson.house.gov",
-      "district": "12"
+      "url": "https://balderson.house.gov"
     },
     {
       "name": "Emilia Strong Sykes",
       "state": "OH",
+      "district": "13",
       "party": "Democrat",
-      "url": "https://sykes.house.gov",
-      "district": "13"
+      "url": "https://sykes.house.gov"
     },
     {
       "name": "David P. Joyce",
       "state": "OH",
+      "district": "14",
       "party": "Republican",
-      "url": "https://joyce.house.gov",
-      "district": "14"
+      "url": "https://joyce.house.gov"
     },
     {
       "name": "Mike Carey",
       "state": "OH",
+      "district": "15",
       "party": "Republican",
-      "url": "https://carey.house.gov",
-      "district": "15"
+      "url": "https://carey.house.gov"
     },
     {
       "name": "David J. Taylor",
       "state": "OH",
+      "district": "2",
       "party": "Republican",
-      "url": "https://taylor.house.gov",
-      "district": "2"
+      "url": "https://taylor.house.gov"
     },
     {
       "name": "Joyce Beatty",
       "state": "OH",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://beatty.house.gov",
-      "district": "3"
+      "url": "https://beatty.house.gov"
     },
     {
       "name": "Jim Jordan",
       "state": "OH",
+      "district": "4",
       "party": "Republican",
-      "url": "https://jordan.house.gov",
-      "district": "4"
+      "url": "https://jordan.house.gov"
     },
     {
       "name": "Robert E. Latta",
       "state": "OH",
+      "district": "5",
       "party": "Republican",
-      "url": "https://latta.house.gov",
-      "district": "5"
+      "url": "https://latta.house.gov"
     },
     {
       "name": "Michael A. Rulli",
       "state": "OH",
+      "district": "6",
       "party": "Republican",
-      "url": "https://rulli.house.gov",
-      "district": "6"
+      "url": "https://rulli.house.gov"
     },
     {
       "name": "Max L. Miller",
       "state": "OH",
+      "district": "7",
       "party": "Republican",
-      "url": "https://maxmiller.house.gov",
-      "district": "7"
+      "url": "https://maxmiller.house.gov"
     },
     {
       "name": "Warren Davidson",
       "state": "OH",
+      "district": "8",
       "party": "Republican",
-      "url": "https://davidson.house.gov",
-      "district": "8"
+      "url": "https://davidson.house.gov"
     },
     {
       "name": "Marcy Kaptur",
       "state": "OH",
+      "district": "9",
       "party": "Democrat",
-      "url": "https://kaptur.house.gov",
-      "district": "9"
+      "url": "https://kaptur.house.gov"
     },
     {
       "name": "Mark Tedford",
       "state": "OK",
+      "district": "1",
       "party": "Republican",
-      "url": null,
-      "district": "1"
+      "url": null
     },
     {
       "name": "Josh Brecheen",
       "state": "OK",
+      "district": "2",
       "party": "Republican",
-      "url": "https://brecheen.house.gov",
-      "district": "2"
+      "url": "https://brecheen.house.gov"
     },
     {
       "name": "Frank D. Lucas",
       "state": "OK",
+      "district": "3",
       "party": "Republican",
-      "url": "https://lucas.house.gov",
-      "district": "3"
+      "url": "https://lucas.house.gov"
     },
     {
       "name": "Tom Cole",
       "state": "OK",
+      "district": "4",
       "party": "Republican",
-      "url": "https://cole.house.gov",
-      "district": "4"
+      "url": "https://cole.house.gov"
     },
     {
       "name": "Stephanie I. Bice",
       "state": "OK",
+      "district": "5",
       "party": "Republican",
-      "url": "https://bice.house.gov",
-      "district": "5"
+      "url": "https://bice.house.gov"
     },
     {
       "name": "Suzanne Bonamici",
       "state": "OR",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://bonamici.house.gov",
-      "district": "1"
+      "url": "https://bonamici.house.gov"
     },
     {
       "name": "Cliff Bentz",
       "state": "OR",
+      "district": "2",
       "party": "Republican",
-      "url": "https://bentz.house.gov",
-      "district": "2"
+      "url": "https://bentz.house.gov"
     },
     {
       "name": "Maxine Dexter",
       "state": "OR",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://dexter.house.gov",
-      "district": "3"
+      "url": "https://dexter.house.gov"
     },
     {
       "name": "Val T. Hoyle",
       "state": "OR",
+      "district": "4",
       "party": "Democrat",
-      "url": "https://hoyle.house.gov",
-      "district": "4"
+      "url": "https://hoyle.house.gov"
     },
     {
       "name": "Janelle S. Bynum",
       "state": "OR",
+      "district": "5",
       "party": "Democrat",
-      "url": "https://bynum.house.gov",
-      "district": "5"
+      "url": "https://bynum.house.gov"
     },
     {
       "name": "Andrea Salinas",
       "state": "OR",
+      "district": "6",
       "party": "Democrat",
-      "url": "https://salinas.house.gov",
-      "district": "6"
+      "url": "https://salinas.house.gov"
     },
     {
       "name": "Brian K. Fitzpatrick",
       "state": "PA",
+      "district": "1",
       "party": "Republican",
-      "url": "https://fitzpatrick.house.gov",
-      "district": "1"
+      "url": "https://fitzpatrick.house.gov"
     },
     {
       "name": "Scott Perry",
       "state": "PA",
+      "district": "10",
       "party": "Republican",
-      "url": "https://perry.house.gov",
-      "district": "10"
+      "url": "https://perry.house.gov"
     },
     {
       "name": "Lloyd Smucker",
       "state": "PA",
+      "district": "11",
       "party": "Republican",
-      "url": "https://smucker.house.gov",
-      "district": "11"
+      "url": "https://smucker.house.gov"
     },
     {
       "name": "Summer L. Lee",
       "state": "PA",
+      "district": "12",
       "party": "Democrat",
-      "url": "https://summerlee.house.gov",
-      "district": "12"
+      "url": "https://summerlee.house.gov"
     },
     {
       "name": "John Joyce",
       "state": "PA",
+      "district": "13",
       "party": "Republican",
-      "url": "https://johnjoyce.house.gov",
-      "district": "13"
+      "url": "https://johnjoyce.house.gov"
     },
     {
       "name": "Guy Reschenthaler",
       "state": "PA",
+      "district": "14",
       "party": "Republican",
-      "url": "https://reschenthaler.house.gov",
-      "district": "14"
+      "url": "https://reschenthaler.house.gov"
     },
     {
       "name": "Glenn Thompson",
       "state": "PA",
+      "district": "15",
       "party": "Republican",
-      "url": "https://thompson.house.gov",
-      "district": "15"
+      "url": "https://thompson.house.gov"
     },
     {
       "name": "Mike Kelly",
       "state": "PA",
+      "district": "16",
       "party": "Republican",
-      "url": "https://kelly.house.gov",
-      "district": "16"
+      "url": "https://kelly.house.gov"
     },
     {
       "name": "Christopher R. Deluzio",
       "state": "PA",
+      "district": "17",
       "party": "Democrat",
-      "url": "https://deluzio.house.gov",
-      "district": "17"
+      "url": "https://deluzio.house.gov"
     },
     {
       "name": "Brendan F. Boyle",
       "state": "PA",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://boyle.house.gov",
-      "district": "2"
+      "url": "https://boyle.house.gov"
     },
     {
       "name": "Dwight Evans",
       "state": "PA",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://evans.house.gov",
-      "district": "3"
+      "url": "https://evans.house.gov"
     },
     {
       "name": "Madeleine Dean",
       "state": "PA",
+      "district": "4",
       "party": "Democrat",
-      "url": "https://dean.house.gov",
-      "district": "4"
+      "url": "https://dean.house.gov"
     },
     {
       "name": "Mary Gay Scanlon",
       "state": "PA",
+      "district": "5",
       "party": "Democrat",
-      "url": "https://scanlon.house.gov",
-      "district": "5"
+      "url": "https://scanlon.house.gov"
     },
     {
       "name": "Chrissy Houlahan",
       "state": "PA",
+      "district": "6",
       "party": "Democrat",
-      "url": "https://houlahan.house.gov",
-      "district": "6"
+      "url": "https://houlahan.house.gov"
     },
     {
       "name": "Ryan Mackenzie",
       "state": "PA",
+      "district": "7",
       "party": "Republican",
-      "url": "https://mackenzie.house.gov",
-      "district": "7"
+      "url": "https://mackenzie.house.gov"
     },
     {
       "name": "Robert P. Bresnahan, Jr.",
       "state": "PA",
+      "district": "8",
       "party": "Republican",
-      "url": "https://bresnahan.house.gov",
-      "district": "8"
+      "url": "https://bresnahan.house.gov"
     },
     {
       "name": "Daniel Meuser",
       "state": "PA",
+      "district": "9",
       "party": "Republican",
-      "url": "https://meuser.house.gov",
-      "district": "9"
+      "url": "https://meuser.house.gov"
     },
     {
       "name": "Pablo José Hernández",
       "state": "PR",
+      "district": "At-Large",
       "party": "Democrat",
-      "url": "https://hernandez.house.gov",
-      "district": "At-Large"
+      "url": "https://hernandez.house.gov"
     },
     {
       "name": "Gabe Amo",
       "state": "RI",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://amo.house.gov",
-      "district": "1"
+      "url": "https://amo.house.gov"
     },
     {
       "name": "Seth Magaziner",
       "state": "RI",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://magaziner.house.gov",
-      "district": "2"
+      "url": "https://magaziner.house.gov"
     },
     {
       "name": "Nancy Mace",
       "state": "SC",
+      "district": "1",
       "party": "Republican",
-      "url": "https://mace.house.gov",
-      "district": "1"
+      "url": "https://mace.house.gov"
     },
     {
       "name": "Joe Wilson",
       "state": "SC",
+      "district": "2",
       "party": "Republican",
-      "url": "https://joewilson.house.gov",
-      "district": "2"
+      "url": "https://joewilson.house.gov"
     },
     {
       "name": "Sheri Biggs",
       "state": "SC",
+      "district": "3",
       "party": "Republican",
-      "url": "https://sheribiggs.house.gov",
-      "district": "3"
+      "url": "https://sheribiggs.house.gov"
     },
     {
       "name": "William R. Timmons IV",
       "state": "SC",
+      "district": "4",
       "party": "Republican",
-      "url": "https://timmons.house.gov",
-      "district": "4"
+      "url": "https://timmons.house.gov"
     },
     {
       "name": "Ralph Norman",
       "state": "SC",
+      "district": "5",
       "party": "Republican",
-      "url": "https://norman.house.gov",
-      "district": "5"
+      "url": "https://norman.house.gov"
     },
     {
       "name": "James E. Clyburn",
       "state": "SC",
+      "district": "6",
       "party": "Democrat",
-      "url": "https://clyburn.house.gov",
-      "district": "6"
+      "url": "https://clyburn.house.gov"
     },
     {
       "name": "Russell Fry",
       "state": "SC",
+      "district": "7",
       "party": "Republican",
-      "url": "https://fry.house.gov",
-      "district": "7"
+      "url": "https://fry.house.gov"
     },
     {
       "name": "Dusty Johnson",
       "state": "SD",
+      "district": "At-Large",
       "party": "Republican",
-      "url": "https://dustyjohnson.house.gov",
-      "district": "At-Large"
+      "url": "https://dustyjohnson.house.gov"
     },
     {
       "name": "Diana Harshbarger",
       "state": "TN",
+      "district": "1",
       "party": "Republican",
-      "url": "https://harshbarger.house.gov",
-      "district": "1"
+      "url": "https://harshbarger.house.gov"
     },
     {
       "name": "Tim Burchett",
       "state": "TN",
+      "district": "2",
       "party": "Republican",
-      "url": "https://burchett.house.gov",
-      "district": "2"
+      "url": "https://burchett.house.gov"
     },
     {
       "name": "Charles J. \"Chuck\" Fleischmann",
       "state": "TN",
+      "district": "3",
       "party": "Republican",
-      "url": "https://fleischmann.house.gov",
-      "district": "3"
+      "url": "https://fleischmann.house.gov"
     },
     {
       "name": "Scott DesJarlais",
       "state": "TN",
+      "district": "4",
       "party": "Republican",
-      "url": "https://desjarlais.house.gov",
-      "district": "4"
+      "url": "https://desjarlais.house.gov"
     },
     {
       "name": "Andrew Ogles",
       "state": "TN",
+      "district": "5",
       "party": "Republican",
-      "url": "https://ogles.house.gov",
-      "district": "5"
+      "url": "https://ogles.house.gov"
     },
     {
       "name": "John W. Rose",
       "state": "TN",
+      "district": "6",
       "party": "Republican",
-      "url": "https://johnrose.house.gov",
-      "district": "6"
+      "url": "https://johnrose.house.gov"
     },
     {
       "name": "Matt Van Epps",
       "state": "TN",
+      "district": "7",
       "party": "Republican",
-      "url": "https://vanepps.house.gov",
-      "district": "7"
+      "url": "https://vanepps.house.gov"
     },
     {
       "name": "David Kustoff",
       "state": "TN",
+      "district": "8",
       "party": "Republican",
-      "url": "https://kustoff.house.gov",
-      "district": "8"
+      "url": "https://kustoff.house.gov"
     },
     {
       "name": "Steve Cohen",
       "state": "TN",
+      "district": "9",
       "party": "Democrat",
-      "url": "https://cohen.house.gov",
-      "district": "9"
+      "url": "https://cohen.house.gov"
     },
     {
       "name": "Nathaniel Moran",
       "state": "TX",
+      "district": "1",
       "party": "Republican",
-      "url": "https://moran.house.gov",
-      "district": "1"
+      "url": "https://moran.house.gov"
     },
     {
       "name": "Michael T. McCaul",
       "state": "TX",
+      "district": "10",
       "party": "Republican",
-      "url": "https://mccaul.house.gov",
-      "district": "10"
+      "url": "https://mccaul.house.gov"
     },
     {
       "name": "August Pfluger",
       "state": "TX",
+      "district": "11",
       "party": "Republican",
-      "url": "https://pfluger.house.gov",
-      "district": "11"
+      "url": "https://pfluger.house.gov"
     },
     {
       "name": "Craig A. Goldman",
       "state": "TX",
+      "district": "12",
       "party": "Republican",
-      "url": "https://craiggoldman.house.gov",
-      "district": "12"
+      "url": "https://craiggoldman.house.gov"
     },
     {
       "name": "Ronny Jackson",
       "state": "TX",
+      "district": "13",
       "party": "Republican",
-      "url": "https://jackson.house.gov",
-      "district": "13"
+      "url": "https://jackson.house.gov"
     },
     {
       "name": "Randy K. Weber, Sr.",
       "state": "TX",
+      "district": "14",
       "party": "Republican",
-      "url": "https://weber.house.gov",
-      "district": "14"
+      "url": "https://weber.house.gov"
     },
     {
       "name": "Monica De La Cruz",
       "state": "TX",
+      "district": "15",
       "party": "Republican",
-      "url": "https://delacruz.house.gov",
-      "district": "15"
+      "url": "https://delacruz.house.gov"
     },
     {
       "name": "Veronica Escobar",
       "state": "TX",
+      "district": "16",
       "party": "Democrat",
-      "url": "https://escobar.house.gov",
-      "district": "16"
+      "url": "https://escobar.house.gov"
     },
     {
       "name": "Pete Sessions",
       "state": "TX",
+      "district": "17",
       "party": "Republican",
-      "url": "https://sessions.house.gov",
-      "district": "17"
+      "url": "https://sessions.house.gov"
     },
     {
       "name": "Christian D. Menefee",
       "state": "TX",
+      "district": "18",
       "party": "Democrat",
-      "url": "https://menefee.house.gov",
-      "district": "18"
+      "url": "https://menefee.house.gov"
     },
     {
       "name": "Jodey C. Arrington",
       "state": "TX",
+      "district": "19",
       "party": "Republican",
-      "url": "https://arrington.house.gov",
-      "district": "19"
+      "url": "https://arrington.house.gov"
     },
     {
       "name": "Dan Crenshaw",
       "state": "TX",
+      "district": "2",
       "party": "Republican",
-      "url": "https://crenshaw.house.gov",
-      "district": "2"
+      "url": "https://crenshaw.house.gov"
     },
     {
       "name": "Joaquin Castro",
       "state": "TX",
+      "district": "20",
       "party": "Democrat",
-      "url": "https://castro.house.gov",
-      "district": "20"
+      "url": "https://castro.house.gov"
     },
     {
       "name": "Chip Roy",
       "state": "TX",
+      "district": "21",
       "party": "Republican",
-      "url": "https://roy.house.gov",
-      "district": "21"
+      "url": "https://roy.house.gov"
     },
     {
       "name": "Troy E. Nehls",
       "state": "TX",
+      "district": "22",
       "party": "Republican",
-      "url": "https://nehls.house.gov",
-      "district": "22"
+      "url": "https://nehls.house.gov"
+    },
+    {
+      "name": "Vacant (TX-23)",
+      "state": "TX",
+      "district": "23",
+      "party": null,
+      "url": null,
+      "vacant": true
     },
     {
       "name": "Beth Van Duyne",
       "state": "TX",
+      "district": "24",
       "party": "Republican",
-      "url": "https://vanduyne.house.gov",
-      "district": "24"
+      "url": "https://vanduyne.house.gov"
     },
     {
       "name": "Roger Williams",
       "state": "TX",
+      "district": "25",
       "party": "Republican",
-      "url": "https://williams.house.gov",
-      "district": "25"
+      "url": "https://williams.house.gov"
     },
     {
       "name": "Brandon Gill",
       "state": "TX",
+      "district": "26",
       "party": "Republican",
-      "url": "https://gill.house.gov",
-      "district": "26"
+      "url": "https://gill.house.gov"
     },
     {
       "name": "Michael Cloud",
       "state": "TX",
+      "district": "27",
       "party": "Republican",
-      "url": "https://cloud.house.gov",
-      "district": "27"
+      "url": "https://cloud.house.gov"
     },
     {
       "name": "Henry Cuellar",
       "state": "TX",
+      "district": "28",
       "party": "Democrat",
-      "url": "https://cuellar.house.gov",
-      "district": "28"
+      "url": "https://cuellar.house.gov"
     },
     {
       "name": "Sylvia R. Garcia",
       "state": "TX",
+      "district": "29",
       "party": "Democrat",
-      "url": "https://sylviagarcia.house.gov",
-      "district": "29"
+      "url": "https://sylviagarcia.house.gov"
     },
     {
       "name": "Keith Self",
       "state": "TX",
+      "district": "3",
       "party": "Republican",
-      "url": "https://keithself.house.gov",
-      "district": "3"
+      "url": "https://keithself.house.gov"
     },
     {
       "name": "Jasmine Crockett",
       "state": "TX",
+      "district": "30",
       "party": "Democrat",
-      "url": "https://crockett.house.gov",
-      "district": "30"
+      "url": "https://crockett.house.gov"
     },
     {
       "name": "John R. Carter",
       "state": "TX",
+      "district": "31",
       "party": "Republican",
-      "url": "https://carter.house.gov",
-      "district": "31"
+      "url": "https://carter.house.gov"
     },
     {
       "name": "Julie Johnson",
       "state": "TX",
+      "district": "32",
       "party": "Democrat",
-      "url": "https://juliejohnson.house.gov",
-      "district": "32"
+      "url": "https://juliejohnson.house.gov"
     },
     {
       "name": "Marc A. Veasey",
       "state": "TX",
+      "district": "33",
       "party": "Democrat",
-      "url": "https://veasey.house.gov",
-      "district": "33"
+      "url": "https://veasey.house.gov"
     },
     {
       "name": "Vicente Gonzalez",
       "state": "TX",
+      "district": "34",
       "party": "Democrat",
-      "url": "https://gonzalez.house.gov",
-      "district": "34"
+      "url": "https://gonzalez.house.gov"
     },
     {
       "name": "Greg Casar",
       "state": "TX",
+      "district": "35",
       "party": "Democrat",
-      "url": "https://casar.house.gov",
-      "district": "35"
+      "url": "https://casar.house.gov"
     },
     {
       "name": "Brian Babin",
       "state": "TX",
+      "district": "36",
       "party": "Republican",
-      "url": "https://babin.house.gov",
-      "district": "36"
+      "url": "https://babin.house.gov"
     },
     {
       "name": "Lloyd Doggett",
       "state": "TX",
+      "district": "37",
       "party": "Democrat",
-      "url": "https://doggett.house.gov",
-      "district": "37"
+      "url": "https://doggett.house.gov"
     },
     {
       "name": "Wesley Hunt",
       "state": "TX",
+      "district": "38",
       "party": "Republican",
-      "url": "https://hunt.house.gov",
-      "district": "38"
+      "url": "https://hunt.house.gov"
     },
     {
       "name": "Pat Fallon",
       "state": "TX",
+      "district": "4",
       "party": "Republican",
-      "url": "https://fallon.house.gov",
-      "district": "4"
+      "url": "https://fallon.house.gov"
     },
     {
       "name": "Lance Gooden",
       "state": "TX",
+      "district": "5",
       "party": "Republican",
-      "url": "https://gooden.house.gov",
-      "district": "5"
+      "url": "https://gooden.house.gov"
     },
     {
       "name": "Jake Ellzey",
       "state": "TX",
+      "district": "6",
       "party": "Republican",
-      "url": "https://ellzey.house.gov",
-      "district": "6"
+      "url": "https://ellzey.house.gov"
     },
     {
       "name": "Lizzie Fletcher",
       "state": "TX",
+      "district": "7",
       "party": "Democrat",
-      "url": "https://fletcher.house.gov",
-      "district": "7"
+      "url": "https://fletcher.house.gov"
     },
     {
       "name": "Morgan Luttrell",
       "state": "TX",
+      "district": "8",
       "party": "Republican",
-      "url": "https://luttrell.house.gov",
-      "district": "8"
+      "url": "https://luttrell.house.gov"
     },
     {
       "name": "Al Green",
       "state": "TX",
+      "district": "9",
       "party": "Democrat",
-      "url": "https://algreen.house.gov",
-      "district": "9"
+      "url": "https://algreen.house.gov"
     },
     {
       "name": "Blake D. Moore",
       "state": "UT",
+      "district": "1",
       "party": "Republican",
-      "url": "https://blakemoore.house.gov",
-      "district": "1"
+      "url": "https://blakemoore.house.gov"
     },
     {
       "name": "Celeste Maloy",
       "state": "UT",
+      "district": "2",
       "party": "Republican",
-      "url": "https://maloy.house.gov",
-      "district": "2"
+      "url": "https://maloy.house.gov"
     },
     {
       "name": "Mike Kennedy",
       "state": "UT",
+      "district": "3",
       "party": "Republican",
-      "url": "https://mikekennedy.house.gov",
-      "district": "3"
+      "url": "https://mikekennedy.house.gov"
     },
     {
       "name": "Burgess Owens",
       "state": "UT",
+      "district": "4",
       "party": "Republican",
-      "url": "https://owens.house.gov",
-      "district": "4"
+      "url": "https://owens.house.gov"
     },
     {
       "name": "Robert J. Wittman",
       "state": "VA",
+      "district": "1",
       "party": "Republican",
-      "url": "https://wittman.house.gov",
-      "district": "1"
+      "url": "https://wittman.house.gov"
     },
     {
       "name": "Suhas Subramanyam",
       "state": "VA",
+      "district": "10",
       "party": "Democrat",
-      "url": "https://subramanyam.house.gov",
-      "district": "10"
+      "url": "https://subramanyam.house.gov"
     },
     {
       "name": "James R. Walkinshaw",
       "state": "VA",
+      "district": "11",
       "party": "Democrat",
-      "url": "https://walkinshaw.house.gov",
-      "district": "11"
+      "url": "https://walkinshaw.house.gov"
     },
     {
       "name": "Jennifer A. Kiggans",
       "state": "VA",
+      "district": "2",
       "party": "Republican",
-      "url": "https://kiggans.house.gov",
-      "district": "2"
+      "url": "https://kiggans.house.gov"
     },
     {
       "name": "Robert C. \"Bobby\" Scott",
       "state": "VA",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://bobbyscott.house.gov",
-      "district": "3"
+      "url": "https://bobbyscott.house.gov"
     },
     {
       "name": "Jennifer L. McClellan",
       "state": "VA",
+      "district": "4",
       "party": "Democrat",
-      "url": "https://mcclellan.house.gov",
-      "district": "4"
+      "url": "https://mcclellan.house.gov"
     },
     {
       "name": "John J. McGuire III",
       "state": "VA",
+      "district": "5",
       "party": "Republican",
-      "url": "https://mcguire.house.gov",
-      "district": "5"
+      "url": "https://mcguire.house.gov"
     },
     {
       "name": "Ben Cline",
       "state": "VA",
+      "district": "6",
       "party": "Republican",
-      "url": "https://cline.house.gov",
-      "district": "6"
+      "url": "https://cline.house.gov"
     },
     {
       "name": "Eugene Simon Vindman",
       "state": "VA",
+      "district": "7",
       "party": "Democrat",
-      "url": "https://vindman.house.gov",
-      "district": "7"
+      "url": "https://vindman.house.gov"
     },
     {
       "name": "Donald S. Beyer, Jr.",
       "state": "VA",
+      "district": "8",
       "party": "Democrat",
-      "url": "https://beyer.house.gov",
-      "district": "8"
+      "url": "https://beyer.house.gov"
     },
     {
       "name": "H. Morgan Griffith",
       "state": "VA",
+      "district": "9",
       "party": "Republican",
-      "url": "https://morgangriffith.house.gov",
-      "district": "9"
+      "url": "https://morgangriffith.house.gov"
     },
     {
       "name": "Stacey E. Plaskett",
       "state": "VI",
+      "district": "At-Large",
       "party": "Democrat",
-      "url": "https://plaskett.house.gov",
-      "district": "At-Large"
+      "url": "https://plaskett.house.gov"
     },
     {
       "name": "Becca Balint",
       "state": "VT",
+      "district": "At-Large",
       "party": "Democrat",
-      "url": "https://balint.house.gov",
-      "district": "At-Large"
+      "url": "https://balint.house.gov"
     },
     {
       "name": "Suzan K. DelBene",
       "state": "WA",
+      "district": "1",
       "party": "Democrat",
-      "url": "https://delbene.house.gov",
-      "district": "1"
+      "url": "https://delbene.house.gov"
     },
     {
       "name": "Marilyn Strickland",
       "state": "WA",
+      "district": "10",
       "party": "Democrat",
-      "url": "https://strickland.house.gov",
-      "district": "10"
+      "url": "https://strickland.house.gov"
     },
     {
       "name": "Rick Larsen",
       "state": "WA",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://larsen.house.gov",
-      "district": "2"
+      "url": "https://larsen.house.gov"
     },
     {
       "name": "Marie Gluesenkamp Perez",
       "state": "WA",
+      "district": "3",
       "party": "Democrat",
-      "url": "https://gluesenkampperez.house.gov",
-      "district": "3"
+      "url": "https://gluesenkampperez.house.gov"
     },
     {
       "name": "Dan Newhouse",
       "state": "WA",
+      "district": "4",
       "party": "Republican",
-      "url": "https://newhouse.house.gov",
-      "district": "4"
+      "url": "https://newhouse.house.gov"
     },
     {
       "name": "Michael Baumgartner",
       "state": "WA",
+      "district": "5",
       "party": "Republican",
-      "url": "https://baumgartner.house.gov",
-      "district": "5"
+      "url": "https://baumgartner.house.gov"
     },
     {
       "name": "Emily Randall",
       "state": "WA",
+      "district": "6",
       "party": "Democrat",
-      "url": "https://randall.house.gov",
-      "district": "6"
+      "url": "https://randall.house.gov"
     },
     {
       "name": "Pramila Jayapal",
       "state": "WA",
+      "district": "7",
       "party": "Democrat",
-      "url": "https://jayapal.house.gov",
-      "district": "7"
+      "url": "https://jayapal.house.gov"
     },
     {
       "name": "Kim Schrier",
       "state": "WA",
+      "district": "8",
       "party": "Democrat",
-      "url": "https://schrier.house.gov",
-      "district": "8"
+      "url": "https://schrier.house.gov"
     },
     {
       "name": "Adam Smith",
       "state": "WA",
+      "district": "9",
       "party": "Democrat",
-      "url": "https://adamsmith.house.gov",
-      "district": "9"
+      "url": "https://adamsmith.house.gov"
     },
     {
       "name": "Bryan Steil",
       "state": "WI",
+      "district": "1",
       "party": "Republican",
-      "url": "https://steil.house.gov",
-      "district": "1"
+      "url": "https://steil.house.gov"
     },
     {
       "name": "Mark Pocan",
       "state": "WI",
+      "district": "2",
       "party": "Democrat",
-      "url": "https://pocan.house.gov",
-      "district": "2"
+      "url": "https://pocan.house.gov"
     },
     {
       "name": "Derrick Van Orden",
       "state": "WI",
+      "district": "3",
       "party": "Republican",
-      "url": "https://vanorden.house.gov",
-      "district": "3"
+      "url": "https://vanorden.house.gov"
     },
     {
       "name": "Gwen Moore",
       "state": "WI",
+      "district": "4",
       "party": "Democrat",
-      "url": "https://gwenmoore.house.gov",
-      "district": "4"
+      "url": "https://gwenmoore.house.gov"
     },
     {
       "name": "Scott Fitzgerald",
       "state": "WI",
+      "district": "5",
       "party": "Republican",
-      "url": "https://fitzgerald.house.gov",
-      "district": "5"
+      "url": "https://fitzgerald.house.gov"
     },
     {
       "name": "Glenn Grothman",
       "state": "WI",
+      "district": "6",
       "party": "Republican",
-      "url": "https://grothman.house.gov",
-      "district": "6"
+      "url": "https://grothman.house.gov"
     },
     {
       "name": "Thomas P. Tiffany",
       "state": "WI",
+      "district": "7",
       "party": "Republican",
-      "url": "https://tiffany.house.gov",
-      "district": "7"
+      "url": "https://tiffany.house.gov"
     },
     {
       "name": "Tony Wied",
       "state": "WI",
+      "district": "8",
       "party": "Republican",
-      "url": "https://wied.house.gov",
-      "district": "8"
+      "url": "https://wied.house.gov"
     },
     {
       "name": "Carol D. Miller",
       "state": "WV",
+      "district": "1",
       "party": "Republican",
-      "url": "https://miller.house.gov",
-      "district": "1"
+      "url": "https://miller.house.gov"
     },
     {
       "name": "Riley M. Moore",
       "state": "WV",
+      "district": "2",
       "party": "Republican",
-      "url": "https://rileymoore.house.gov",
-      "district": "2"
+      "url": "https://rileymoore.house.gov"
     },
     {
       "name": "Harriet M. Hageman",
       "state": "WY",
+      "district": "At-Large",
       "party": "Republican",
-      "url": "https://hageman.house.gov",
-      "district": "At-Large"
+      "url": "https://hageman.house.gov"
     }
   ]
 }

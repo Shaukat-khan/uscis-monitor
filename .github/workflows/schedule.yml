@@ -14,6 +14,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: citizenship-civics-publish
+  cancel-in-progress: false
+
 jobs:
   update-civics-data:
     runs-on: ubuntu-latest
@@ -29,10 +33,15 @@ jobs:
           GMAIL_PASSWORD: ${{ secrets.GMAIL_PASSWORD }}
           NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
           SIMULATE_CHANGE: ${{ github.event.inputs.simulate_change == 'true' && '1' || '' }}
+          SEND_HEARTBEAT: ${{ github.event_name == 'schedule' && '1' || '' }}
         run: python monitor.py
-      - uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "Update civics_data.json snapshot"
-          file_pattern: civics_data.json
-          commit_user_name: uscis-monitor-bot
-          commit_user_email: 41898282+github-actions[bot]@users.noreply.github.com
+      - name: Publish validated snapshot
+        if: github.ref == 'refs/heads/main' && github.event.inputs.simulate_change != 'true'
+        run: |
+          set -eu
+          git diff --quiet -- civics_data.json && exit 0
+          git config user.name uscis-monitor-bot
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- civics_data.json
+          git commit -m 'Update civics_data.json snapshot'
+          git push origin HEAD:refs/heads/main
