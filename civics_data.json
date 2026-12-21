@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:05:16Z",
+  "generated_at": "2026-12-21T21:54:48Z",
   "sources": {
     "civics_pdf": "https://www.uscis.gov/sites/default/files/document/questions-and-answers/2025-Civics-Test-128-Questions-and-Answers.pdf",
     "civics_pdf_sha256": "f280608c0fb6dc1eba344b4746a7ba52d02fe411fba30cedd4371819f0abe11c",
@@ -7,9 +7,9 @@
     "legislators": "https://unitedstates.github.io/congress-legislators/legislators-current.json",
     "governors": "https://en.wikipedia.org/wiki/List_of_current_United_States_governors",
     "house": "https://www.house.gov/representatives",
-    "senate": "https://www.senate.gov/senators/index.htm",
     "house_clerk_roster": "https://clerk.house.gov/xml/lists/MemberData.xml",
-    "house_clerk_published_at": "2026-12-03"
+    "house_clerk_published_at": "2026-12-03",
+    "senate": "https://www.senate.gov/senators/index.htm"
   },
   "civics_questions": {
     "1": {
@@ -2088,10 +2088,10 @@
       "class": 1
     },
     {
-      "name": "Jon Husted",
+      "name": "Sherrod Brown",
       "state": "OH",
-      "party": "Republican",
-      "url": "https://www.husted.senate.gov",
+      "party": "Democrat",
+      "url": null,
       "class": 3
     },
     {
