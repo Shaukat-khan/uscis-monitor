@@ -863,6 +863,9 @@ def main() -> int:
 
     changes = find_changes(previous, current) if previous else []
     save_json(DATA_FILE, current)
+    if changes and (output := os.environ.get("GITHUB_OUTPUT")):
+        with open(output, "a", encoding="utf-8") as stream:
+            stream.write("civics_changed=true\n")
 
     if not previous:
         print("No previous snapshot — saved baseline. No email.")
@@ -881,7 +884,7 @@ def main() -> int:
     body = format_email(changes, current)
     print(body)
     send_email(
-        f"US Citizenship Ready data updated — {len(changes)} change(s)",
+        f"US Citizenship Ready data changes detected — {len(changes)} change(s)",
         body,
     )
     return 0
