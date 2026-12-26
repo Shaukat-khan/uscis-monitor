@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 concurrency:
   group: citizenship-civics-publish
@@ -28,6 +29,7 @@ jobs:
           python-version: "3.11"
       - run: pip install requests pypdf
       - name: Build civics_data.json and notify on changes
+        id: monitor
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_PASSWORD: ${{ secrets.GMAIL_PASSWORD }}
@@ -35,13 +37,20 @@ jobs:
           SIMULATE_CHANGE: ${{ github.event.inputs.simulate_change == 'true' && '1' || '' }}
           SEND_HEARTBEAT: ${{ github.event_name == 'schedule' && '1' || '' }}
         run: python monitor.py
-      - name: Publish validated snapshot
-        if: github.ref == 'refs/heads/main' && github.event.inputs.simulate_change != 'true'
+      - name: Open pull request for validated changes
+        if: github.ref == 'refs/heads/main' && steps.monitor.outputs.civics_changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
           git diff --quiet -- civics_data.json && exit 0
+          branch="automation/civics-feed-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          git switch -c "$branch"
           git config user.name uscis-monitor-bot
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- civics_data.json
-          git commit -m 'Update civics_data.json snapshot'
-          git push origin HEAD:refs/heads/main
+          git commit -m 'Propose validated civics data update'
+          git push origin "HEAD:refs/heads/$branch"
+          gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" \
+            --title 'Review validated civics data update' \
+            --body "Monitor validation passed. Review the source dates and changed records before merging. [Workflow run]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)."

@@ -1,6 +1,8 @@
 import json
 import unittest
 from copy import deepcopy
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 from monitor import (
@@ -137,6 +139,67 @@ class CompareTests(unittest.TestCase):
         save.assert_called_once_with("civics_data.json", {"executive": {"president": "Ｄonald\u00a0J. Trump"}})
         self.assertEqual(email.call_count, 1)
         self.assertEqual(email.call_args.args[0], "US Citizenship Ready monitor still running")
+
+    def test_scheduled_timestamp_only_update_sends_heartbeat_without_requesting_review(self):
+        old = {
+            "generated_at": "2026-12-21T14:00:00Z",
+            "sources": {"house_clerk_published_at": "2026-12-03"},
+            "executive": {"president": "Donald J. Trump"},
+        }
+        new = deepcopy(old)
+        new["generated_at"] = "2026-12-28T14:00:00Z"
+        with TemporaryDirectory() as directory:
+            output = Path(directory) / "output"
+            with (
+                patch.dict("os.environ", {
+                    "GITHUB_OUTPUT": str(output), "SEND_HEARTBEAT": "1", "SIMULATE_CHANGE": "",
+                }),
+                patch("monitor.load_json", return_value=old),
+                patch("monitor.build_dataset", return_value=new),
+                patch("monitor._assert_safe_publish") as validate,
+                patch("monitor.save_json") as save,
+                patch("monitor.send_email") as email,
+            ):
+                self.assertEqual(main(), 0)
+            self.assertFalse(output.exists())
+        validate.assert_called_once_with(old, new)
+        save.assert_called_once_with("civics_data.json", new)
+        email.assert_called_once()
+        self.assertEqual(email.call_args.args[0], "US Citizenship Ready monitor still running")
+
+    def test_only_validated_substantive_snapshot_requests_review(self):
+        old = {"executive": {"speaker_of_the_house": "Previous Speaker"},
+               "governors": [{"state": "OH", "name": "Mike DeWine"}]}
+        new = deepcopy(old)
+        new["executive"]["speaker_of_the_house"] = "New Speaker"
+
+        cases = (
+            ("real change", "", None, True),
+            ("simulation", "1", None, False),
+            ("validation error", "", ValueError("stale source"), False),
+        )
+        for label, simulate, validation_error, review_requested in cases:
+            with self.subTest(case=label), TemporaryDirectory() as directory:
+                output = Path(directory) / "output"
+                with (
+                    patch.dict("os.environ", {"GITHUB_OUTPUT": str(output), "SIMULATE_CHANGE": simulate}),
+                    patch("monitor.load_json", return_value=old),
+                    patch("monitor.build_dataset", return_value=new),
+                    patch("monitor._assert_safe_publish", side_effect=validation_error),
+                    patch("monitor.save_json") as save,
+                    patch("monitor.send_email"),
+                ):
+                    if validation_error:
+                        with self.assertRaisesRegex(ValueError, "stale source"):
+                            main()
+                    else:
+                        self.assertEqual(main(), 0)
+                if review_requested:
+                    save.assert_called_once_with("civics_data.json", new)
+                    self.assertEqual(output.read_text(encoding="utf-8"), "civics_changed=true\n")
+                else:
+                    save.assert_not_called()
+                    self.assertFalse(output.exists())
 
     def test_simulated_ohio_governor_is_detected(self):
         baseline = {
