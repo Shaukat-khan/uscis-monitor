@@ -1,9 +1,12 @@
 import json
 import unittest
+from copy import deepcopy
+from unittest.mock import patch
 
 from monitor import (
     apply_current_officials,
     find_changes,
+    main,
     maybe_simulate,
     parse_questions,
     parse_governors_wikitext,
@@ -69,6 +72,72 @@ HTML_2025 = """
 
 
 class CompareTests(unittest.TestCase):
+    def test_november_30_url_changes_are_not_officeholder_changes(self):
+        # Captured from the snapshots immediately before and after the Nov. 30 report.
+        senators = [
+            ("LA", 3, "John Kennedy", "Republican", "https://www.kennedy.senate.gov/public", "https://www.kennedy.senate.gov"),
+            ("MD", 1, "Angela D. Alsobrooks", "Democrat", "https://www.alsobrooks.senate.gov", "https://alsobrooks.senate.gov"),
+            ("PA", 1, "David McCormick", "Republican", "https://www.mccormick.senate.gov", "https://mccormick.senate.gov"),
+        ]
+        old = {
+            "senators": [
+                {"state": state, "class": term, "name": name, "party": party, "url": before}
+                for state, term, name, party, before, _ in senators
+            ],
+            "representatives": [
+                {"state": "OK", "district": "1", "name": "Kevin Hern",
+                 "party": "Republican", "url": "https://hern.house.gov"},
+            ],
+        }
+        new = deepcopy(old)
+        for row, (_, _, _, _, _, after) in zip(new["senators"], senators):
+            row["url"] = after
+        new["representatives"][0]["url"] = None
+
+        self.assertEqual(find_changes(old, new), [])
+        new["representatives"][0]["name"] = "Mark Tedford"
+        self.assertEqual(find_changes(old, new), [
+            "representatives: Representative OK-1 (Mark Tedford) changed from Kevin Hern to Mark Tedford",
+        ])
+
+    def test_unicode_formatting_does_not_mutate_either_snapshot(self):
+        old = {
+            "senators": [{"state": "MD", "class": 1, "name": "Angela D. Alsobrooks"}],
+            "civics_questions": {
+                "97": {"question": "What happened?", "answers": ['"Women\'s rights" - a cause']},
+            },
+        }
+        new = deepcopy(old)
+        new["senators"][0].update(state="ＭＤ", name="Ａngela\u200b\u00a0D.\t Alsobrooks \ufeff")
+        new["civics_questions"]["97"] = {
+            "question": "Ｗhat happened?",
+            "answers": ["“Women’s rights”\u00a0—  a cause"],
+        }
+        original_old, original_new = deepcopy(old), deepcopy(new)
+
+        self.assertEqual(find_changes(old, new), [])
+        self.assertEqual(old, original_old)
+        self.assertEqual(new, original_new)
+
+        new["civics_questions"]["97"]["answers"] = ["A different answer"]
+        self.assertEqual(find_changes(old, new), ["Question 97 answer updated"])
+
+    def test_scheduled_formatting_only_update_saves_original_and_sends_heartbeat(self):
+        old = {"executive": {"president": "Donald J. Trump"}}
+        new = {"executive": {"president": "Ｄonald\u00a0J. Trump"}}
+        with (
+            patch.dict("os.environ", {"SEND_HEARTBEAT": "1", "SIMULATE_CHANGE": ""}),
+            patch("monitor.load_json", return_value=old),
+            patch("monitor.build_dataset", return_value=new),
+            patch("monitor._assert_safe_publish"),
+            patch("monitor.save_json") as save,
+            patch("monitor.send_email") as email,
+        ):
+            self.assertEqual(main(), 0)
+        save.assert_called_once_with("civics_data.json", {"executive": {"president": "Ｄonald\u00a0J. Trump"}})
+        self.assertEqual(email.call_count, 1)
+        self.assertEqual(email.call_args.args[0], "US Citizenship Ready monitor still running")
+
     def test_simulated_ohio_governor_is_detected(self):
         baseline = {
             "civics_questions": {
@@ -121,14 +190,14 @@ class CompareTests(unittest.TestCase):
 
 
 class ParseTests(unittest.TestCase):
-    def test_pdf_does_not_keep_footers_or_visit_links(self):
+    def test_pdf_omits_footers_and_keeps_official_source_hints_until_overlay(self):
         parsed = parse_questions(PDF_SNIPPET)
-        self.assertEqual(parsed["30"]["answers"], [])
-        self.assertEqual(parsed["38"]["answers"], [])
-        self.assertEqual(parsed["39"]["answers"], [])
-        self.assertEqual(parsed["57"]["answers"], [])
-        self.assertNotIn("6 of 19", " ".join(parsed["38"]["answers"]))
-        self.assertNotIn("uscis.gov", " ".join(parsed["38"]["answers"]))
+        for number in ("30", "38", "39", "57"):
+            with self.subTest(question=number):
+                self.assertEqual(len(parsed[number]["answers"]), 1)
+                self.assertTrue(parsed[number]["answers"][0].startswith(
+                    "Visit uscis.gov/citizenship/testupdates for the name of "))
+                self.assertNotIn("6 of 19", parsed[number]["answers"][0])
         self.assertEqual(
             parsed["40"]["answers"],
             ["The Vice President (of the United States)"],

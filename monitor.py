@@ -475,13 +475,26 @@ def _comparison_text(value: str) -> str:
     return " ".join(value.split())
 
 
+_REPORT_PUNCTUATION = str.maketrans({
+    "‘": "'", "’": "'", "‚": "'", "‛": "'",
+    "“": '"', "”": '"', "„": '"', "‟": '"',
+    "‐": "-", "‑": "-", "‒": "-", "–": "-", "—": "-", "―": "-", "−": "-",
+})
+
+
+def _report_text(value: str) -> str:
+    """Normalize text only for matching seats and deciding what to report."""
+    value = unicodedata.normalize("NFKC", _comparison_text(value))
+    return " ".join(value.translate(_REPORT_PUNCTUATION).split())
+
+
 def canonicalize(obj: Any) -> Any:
     if isinstance(obj, dict):
         return {k: canonicalize(v) for k, v in sorted(obj.items())}
     if isinstance(obj, list):
         return [canonicalize(v) for v in obj]
     if isinstance(obj, str):
-        return _comparison_text(obj)
+        return _report_text(obj)
     return obj
 
 
@@ -489,7 +502,7 @@ def canonicalize(obj: Any) -> Any:
 def _index_by(rows: list[dict[str, Any]], *keys: str) -> dict[str, dict[str, Any]]:
     out = {}
     for row in rows:
-        key = "|".join(_comparison_text(str(row.get(k, ""))) for k in keys)
+        key = "|".join(_report_text(str(row.get(k, ""))) for k in keys)
         out[key] = row
     return out
 
