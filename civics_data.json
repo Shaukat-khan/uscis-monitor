@@ -2847,11 +2847,12 @@
       "url": "https://hurd.house.gov"
     },
     {
-      "name": "Lauren Boebert",
+      "name": "Vacant (CO-4)",
       "state": "CO",
       "district": "4",
-      "party": "Republican",
-      "url": "https://boebert.house.gov"
+      "party": null,
+      "url": null,
+      "vacant": true
     },
     {
       "name": "Jeff Crank",
